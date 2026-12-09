@@ -467,6 +467,100 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'how-to-find-cheap-flight-tickets-and-best-fares',
+    title: 'How to Find Cheap Flight Tickets, Sasta Tickets & the Best Flight Rates in 2026',
+    seoTitle: 'Cheap Flight Tickets & Best Flight Rates (2026) | Decent Aviation',
+    metaDescription: 'Learn how an expert travel agent secures cheap fares, low class fares, sasta tickets, and the best ticket prices across 6,074+ international airports.',
+    category: 'Flight Tips',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-09',
+    updatedAt: '2026-12-09',
+    verifiedImmigration: false,
+    readTime: '4 min read',
+    tableOfContents: [
+      'Timing Your Booking Window',
+      'Comparing Low Class Fares vs. Flexible Tariffs',
+      'Why Working with an Expert Travel Agent Saves Money',
+    ],
+    excerpt:
+      'Practical strategies to lock in cheap tickets, low class fares, and the best flight rates without hidden baggage or date-change penalties.',
+    content: [
+      {
+        heading: 'Timing Your Booking Window',
+        paragraphs: [
+          'Finding a genuine sasta ticket or cheap fare requires looking beyond headline search prices. Low class fares often exclude checked baggage or carry strict non-refundable penalties.',
+        ],
+      },
+      {
+        heading: 'Comparing Low Class Fares vs. Flexible Tariffs',
+        paragraphs: [
+          'By comparing live airline inventory across nearby hubs and mid-week departures, an expert travel agent can often secure a lower total ticket price with better transit times and clear baggage rules.',
+        ],
+      },
+      {
+        heading: 'Why Working with an Expert Travel Agent Saves Money',
+        paragraphs: [
+          'Before issuing any flight ticket, always request a written fare breakdown showing checked bag allowance, date-change fees, and refundability.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How can I get the best ticket price on international flights?',
+        answer: 'Book 4–8 weeks ahead for international routes, stay flexible by 1–2 days on departure, and ask an expert travel agent to check split-ticketing and alternate hub fares.',
+      },
+      {
+        question: 'Do low class fares include checked baggage?',
+        answer: 'Not always. Some promotional Economy or Basic fares only include cabin baggage, so always verify the baggage allowance before confirming your cheap ticket.',
+      },
+    ],
+  },
+  {
+    slug: 'uk-evisa-and-travel-updates-2026-guide',
+    title: 'UK eVisa & Digital Immigration Updates: What Travellers Need to Know in 2026',
+    seoTitle: 'UK eVisa & Travel Updates (2026 Guide) | Decent Aviation',
+    metaDescription: 'Updated 2026 guidance on UK eVisa digital status, UKVI account linking, passport updates, and boarding checks for international travellers.',
+    category: 'Visa Updates',
+    author: 'Decent Aviation Visa Research Desk',
+    publishedAt: '2026-12-09',
+    updatedAt: '2026-12-09',
+    verifiedImmigration: true,
+    readTime: '4 min read',
+    tableOfContents: [
+      'Transition from BRP to UK eVisa',
+      'Linking Your Current Passport to UKVI',
+      'Pre-Departure Airline Boarding Checks',
+    ],
+    excerpt:
+      'Essential 2026 update on UK eVisa digital immigration status, linking your passport to your UKVI account, and avoiding airline boarding delays.',
+    content: [
+      {
+        heading: 'Transition from BRP to UK eVisa',
+        paragraphs: [
+          'The UK has transitioned physical Biometric Residence Permits (BRPs) and vignette stickers to digital UK eVisa records accessed via your UKVI account.',
+        ],
+      },
+      {
+        heading: 'Linking Your Current Passport to UKVI',
+        paragraphs: [
+          'Before flying to London, Manchester, or Birmingham, ensure your current passport number is linked inside your UKVI profile and generate a share code if requested.',
+        ],
+      },
+      {
+        heading: 'Pre-Departure Airline Boarding Checks',
+        paragraphs: [
+          'Airlines verify digital immigration status electronically at check-in, so keeping your UKVI details up to date prevents last-minute boarding issues.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I still need to carry a physical BRP when travelling to the UK in 2026?',
+        answer: 'No, physical BRPs have been replaced by digital UK eVisas. Ensure your current passport is linked to your UKVI account before travel.',
+      },
+    ],
+  },
 ];
 
 export const INITIAL_TESTIMONIALS: TestimonialItem[] = [];
