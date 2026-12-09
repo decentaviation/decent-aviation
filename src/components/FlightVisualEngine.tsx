@@ -40,17 +40,8 @@ export function FlightVisualEngine() {
       cancelIdleCallback?: (id: number) => void;
     };
 
-    if (typeof win.requestIdleCallback === 'function') {
-      const id = win.requestIdleCallback(() => {
-        void loadThreeFlightGlobe();
-      }, { timeout: 1400 });
-      return () => win.cancelIdleCallback?.(id);
-    }
-
-    const timer = window.setTimeout(() => {
-      void loadThreeFlightGlobe();
-    }, 500);
-    return () => window.clearTimeout(timer);
+    // Defer Three.js chunk loading until IntersectionObserver triggers near the viewport
+    return undefined;
   }, [isDesktop, shouldMountGlobe]);
 
   // Mount WebGL scene ahead of scroll into viewport so desktop users see it ready immediately
