@@ -14,7 +14,7 @@ export function AeoFaqSection({ heading, subtitle, faqs }: AeoFaqSectionProps) {
     <section aria-labelledby="aeo-faq-heading" className="max-w-7xl mx-auto px-4 sm:px-6 py-14">
       <div className="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-10 space-y-8">
         <div className="max-w-2xl space-y-1.5 border-b border-slate-100 pb-5">
-          <div className="text-xs font-semibold text-[#8F6D25]">Frequently Asked Questions</div>
+          <div className="text-xs font-semibold text-[#785A1D]">Frequently Asked Questions</div>
           <h2 id="aeo-faq-heading" className="text-2xl sm:text-3xl font-semibold text-[#162636]">
             {heading}
           </h2>

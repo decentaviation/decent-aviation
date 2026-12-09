@@ -350,8 +350,8 @@ export function Footer() {
           </div>
 
           <div className="flex flex-wrap items-center justify-center lg:justify-end gap-x-3 gap-y-2">
-            <nav aria-label="Legal Links" className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1">
-              <Link to="/privacy-policy" className="hover:text-[#F4E5BE] transition-colors whitespace-nowrap">
+            <nav aria-label="Legal Links" className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+              <Link to="/privacy-policy" className="inline-flex items-center min-h-[44px] px-1.5 hover:text-[#F4E5BE] transition-colors whitespace-nowrap">
                 Privacy Policy
               </Link>
               <span aria-hidden="true" className="text-[#DEC17E]/30">
@@ -359,20 +359,20 @@ export function Footer() {
               </span>
               <Link
                 to="/terms-and-conditions"
-                className="hover:text-[#F4E5BE] transition-colors whitespace-nowrap"
+                className="inline-flex items-center min-h-[44px] px-1.5 hover:text-[#F4E5BE] transition-colors whitespace-nowrap"
               >
                 Terms of Service
               </Link>
               <span aria-hidden="true" className="text-[#DEC17E]/30">
                 |
               </span>
-              <Link to="/refund-policy" className="hover:text-[#F4E5BE] transition-colors whitespace-nowrap">
+              <Link to="/refund-policy" className="inline-flex items-center min-h-[44px] px-1.5 hover:text-[#F4E5BE] transition-colors whitespace-nowrap">
                 Refund Policy
               </Link>
               <span aria-hidden="true" className="text-[#DEC17E]/30">
                 |
               </span>
-              <Link to="/cookie-policy" className="hover:text-[#F4E5BE] transition-colors whitespace-nowrap">
+              <Link to="/cookie-policy" className="inline-flex items-center min-h-[44px] px-1.5 hover:text-[#F4E5BE] transition-colors whitespace-nowrap">
                 Cookie Policy
               </Link>
             </nav>

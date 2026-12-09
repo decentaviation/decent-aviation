@@ -424,7 +424,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
 
   // Uniform pixel-locked height & anti-overflow across text, date, number, and select controls
   const inputBaseClass =
-    'w-full min-w-0 max-w-full h-11 sm:h-[38px] px-3 text-base sm:text-[13px] leading-tight bg-white border rounded-xl text-[#162332] placeholder:text-slate-400 transition-colors hover:border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#DFC17B]/70 focus:border-[#8F6D25]';
+    'w-full min-w-0 max-w-full h-11 sm:h-[38px] px-3 text-base sm:text-[13px] leading-tight bg-white border rounded-xl text-[#162332] placeholder:text-slate-600 transition-colors hover:border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#DFC17B]/70 focus:border-[#8F6D25]';
   const labelClass = 'block text-[11px] font-semibold tracking-[0.01em] text-slate-600 mb-1 truncate';
   const errorClass = 'text-[11px] text-red-600 mt-1 leading-tight';
   const primaryBtnClass =
@@ -643,7 +643,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                         onClick={() => setFlights((p) => ({ ...p, from: p.to, to: p.from }))}
                         title="Swap origin and destination"
                         aria-label="Swap origin and destination"
-                        className="shrink-0 inline-flex items-center gap-1 px-2 h-7 text-[11px] font-semibold text-[#8F6D25] hover:text-[#162636] hover:bg-white rounded-lg transition-colors whitespace-nowrap cursor-pointer"
+                        className="shrink-0 inline-flex items-center gap-1 px-2 h-7 text-[11px] font-semibold text-[#785A1D] hover:text-[#162636] hover:bg-white rounded-lg transition-colors whitespace-nowrap cursor-pointer"
                       >
                         <ArrowLeftRight className="w-3.5 h-3.5" />
                         <span className="hidden sm:inline">Swap</span>
@@ -734,7 +734,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                                         ),
                                       }))
                                     }
-                                    className="h-11 sm:h-[38px] w-8 inline-flex items-center justify-center text-slate-400 hover:text-red-600 shrink-0 cursor-pointer"
+                                    className="h-11 sm:h-[38px] w-8 inline-flex items-center justify-center text-slate-600 hover:text-red-600 shrink-0 cursor-pointer"
                                   >
                                     <Trash2 className="w-3.5 h-3.5" />
                                   </button>
@@ -753,7 +753,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                               multiCitySegments: [...p.multiCitySegments, { from: '', to: '', date: '' }],
                             }))
                           }
-                          className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#162636] hover:text-[#8F6D25] cursor-pointer"
+                          className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#162636] hover:text-[#785A1D] cursor-pointer"
                         >
                           <Plus className="w-3.5 h-3.5" /> Add Another Flight Leg
                         </button>
@@ -877,7 +877,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                           type="number"
                           min={1}
                           max={9}
-                          value={flights.adults}
+                          aria-label="Adults" value={flights.adults}
                           onChange={(e) => setFlights((p) => ({ ...p, adults: Math.max(1, Number(e.target.value)) }))}
                           className={`${inputBaseClass} border-slate-200 tabular-nums px-2.5`}
                         />
@@ -888,7 +888,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                           type="number"
                           min={0}
                           max={8}
-                          value={flights.children}
+                          aria-label="Children" value={flights.children}
                           onChange={(e) => setFlights((p) => ({ ...p, children: Math.max(0, Number(e.target.value)) }))}
                           className={`${inputBaseClass} border-slate-200 tabular-nums px-2.5`}
                         />
@@ -899,7 +899,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                           type="number"
                           min={0}
                           max={4}
-                          value={flights.infants}
+                          aria-label="Infants" value={flights.infants}
                           onChange={(e) => setFlights((p) => ({ ...p, infants: Math.max(0, Number(e.target.value)) }))}
                           className={`${inputBaseClass} border-slate-200 tabular-nums px-2.5`}
                         />
@@ -924,7 +924,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                             type="number"
                             min={1}
                             max={9}
-                            value={flights.adults}
+                            aria-label="Adults" value={flights.adults}
                             onChange={(e) => setFlights((p) => ({ ...p, adults: Math.max(1, Number(e.target.value)) }))}
                             className={`${inputBaseClass} border-slate-200 tabular-nums`}
                           />
@@ -935,7 +935,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                             type="number"
                             min={0}
                             max={8}
-                            value={flights.children}
+                            aria-label="Children" value={flights.children}
                             onChange={(e) => setFlights((p) => ({ ...p, children: Math.max(0, Number(e.target.value)) }))}
                             className={`${inputBaseClass} border-slate-200 tabular-nums`}
                           />
@@ -946,7 +946,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                             type="number"
                             min={0}
                             max={4}
-                            value={flights.infants}
+                            aria-label="Infants" value={flights.infants}
                             onChange={(e) => setFlights((p) => ({ ...p, infants: Math.max(0, Number(e.target.value)) }))}
                             className={`${inputBaseClass} border-slate-200 tabular-nums`}
                           />
@@ -1215,7 +1215,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                       <span className="font-semibold text-[#162636]">
                         Advisory Guide ({visa.applicants} {visa.applicants === 1 ? 'applicant' : 'applicants'})
                       </span>
-                      <span className="font-mono font-bold text-[#8F6D25] tabular-nums">
+                      <span className="font-mono font-bold text-[#785A1D] tabular-nums">
                         From {formatPrice(95 * Math.max(1, visa.applicants))}
                       </span>
                     </div>
@@ -1456,7 +1456,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                           budgetRange: `Around ${formatPrice(umrahEstimateUsd)} (${currency})`,
                         }))
                       }
-                      className="text-[11px] font-semibold text-[#8F6D25] hover:text-[#162636] whitespace-nowrap cursor-pointer"
+                      className="text-[11px] font-semibold text-[#785A1D] hover:text-[#162636] whitespace-nowrap cursor-pointer"
                     >
                       Use as Budget
                     </button>
@@ -1684,7 +1684,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
                           preferredBudget: `${formatRange(hotelMinNight, hotelMaxNight, '/night')} (${currency})`,
                         }))
                       }
-                      className="text-[11px] font-semibold text-[#8F6D25] hover:text-[#162636] whitespace-nowrap cursor-pointer"
+                      className="text-[11px] font-semibold text-[#785A1D] hover:text-[#162636] whitespace-nowrap cursor-pointer"
                     >
                       Apply Guide
                     </button>

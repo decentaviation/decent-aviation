@@ -263,6 +263,7 @@ export default defineConfig(() => {
     ],
     build: {
       target: 'es2022',
+      modulePreload: false,
       rollupOptions: {
         input: MPA_HTML_INPUTS,
         output: {

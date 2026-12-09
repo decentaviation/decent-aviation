@@ -217,7 +217,7 @@ export function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 cv-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
           <div className="max-w-2xl">
-            <div className="text-xs font-semibold text-[#8F6D25] mb-2">Core Travel Divisions</div>
+            <div className="text-xs font-semibold text-[#785A1D] mb-2">Core Travel Divisions</div>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#162636]">
               Bespoke International Planning Under One Roof
             </h2>
@@ -265,14 +265,14 @@ export function HomePage() {
                     <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-slate-200/90 flex items-center justify-center">
                       {service.icon}
                     </div>
-                    <span className="font-mono text-xs text-slate-400 tabular-nums">0{index + 1}</span>
+                    <span className="font-mono text-xs text-slate-600 tabular-nums">0{index + 1}</span>
                   </div>
                   <h3 className="text-lg font-semibold text-[#162636] mb-2">{service.title}</h3>
                   <p className="text-sm text-slate-600 leading-relaxed">{service.desc}</p>
                 </div>
                 <Link
                   to={service.to}
-                  className="mt-6 pt-4 border-t border-slate-100 inline-flex items-center justify-between w-full text-xs sm:text-sm font-semibold text-[#162636] hover:text-[#8F6D25] transition-colors"
+                  className="mt-6 pt-4 border-t border-slate-100 inline-flex items-center justify-between w-full text-xs sm:text-sm font-semibold text-[#162636] hover:text-[#785A1D] transition-colors"
                 >
                   <span>{service.cta}</span>
                   <ArrowRight className="w-4 h-4" />
@@ -293,7 +293,7 @@ export function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 space-y-5 sm:space-y-6 max-w-3xl lg:max-w-none">
             <div>
-              <div className="text-xs font-semibold text-[#8F6D25] mb-2">Flight Routing Desk</div>
+              <div className="text-xs font-semibold text-[#785A1D] mb-2">Flight Routing Desk</div>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#162636]">
                 Precision Flight Planning Without Guesswork
               </h2>
@@ -313,7 +313,7 @@ export function HomePage() {
               ].map((spec) => (
                 <div key={spec.label} className="space-y-0.5">
                   <dt className="text-xs sm:text-sm font-semibold text-[#162636] flex items-center gap-1.5">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#8F6D25] shrink-0" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#785A1D] shrink-0" />
                     <span>{spec.label}</span>
                   </dt>
                   <dd className="text-xs text-slate-500 pl-5">{spec.note}</dd>
@@ -334,7 +334,7 @@ export function HomePage() {
                 to="/flight-booking"
                 className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-slate-200 bg-[#FAF9F6] text-[#162636] text-sm font-semibold hover:border-[#B68F3E] transition-colors whitespace-nowrap"
               >
-                <Plane className="w-4 h-4 text-[#8F6D25]" />
+                <Plane className="w-4 h-4 text-[#785A1D]" />
                 <span>Explore Cabin &amp; Route Options</span>
               </Link>
             </div>
@@ -419,7 +419,7 @@ export function HomePage() {
       {/* Section 6: Curated Packages */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 cv-auto">
         <div className="max-w-2xl mb-8 sm:mb-10">
-          <div className="text-xs font-semibold text-[#8F6D25] mb-2">Curated Itineraries</div>
+          <div className="text-xs font-semibold text-[#785A1D] mb-2">Curated Itineraries</div>
           <h2 className="text-2xl sm:text-3xl font-bold text-[#162636]">Featured Travel Packages</h2>
         </div>
 
@@ -445,12 +445,12 @@ export function HomePage() {
                       </span>
                     </div>
                     <h3 className="text-lg font-semibold text-[#162636] mb-1.5">{pkg.title}</h3>
-                    <p className="text-xs font-semibold text-[#8F6D25] mb-3">{pkg.destination}</p>
+                    <p className="text-xs font-semibold text-[#785A1D] mb-3">{pkg.destination}</p>
                     <p className="text-sm text-slate-600 leading-relaxed mb-4">{pkg.summary}</p>
                     <ul className="space-y-1.5 text-xs text-slate-600">
                       {pkg.highlights.map((h) => (
                         <li key={h} className="flex items-start gap-2">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#8F6D25] shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-[#785A1D] shrink-0 mt-0.5" />
                           <span>{h}</span>
                         </li>
                       ))}
@@ -465,7 +465,7 @@ export function HomePage() {
                           destination: pkg.destination,
                         })
                       }
-                      className="inline-flex items-center min-h-[38px] px-1 text-xs font-semibold text-[#162636] hover:text-[#8F6D25] whitespace-nowrap"
+                      className="inline-flex items-center min-h-[38px] px-1 text-xs font-semibold text-[#162636] hover:text-[#785A1D] whitespace-nowrap"
                     >
                       Request Quote →
                     </button>
@@ -481,7 +481,7 @@ export function HomePage() {
       <section className="bg-white border-y border-slate-200/80 cv-auto">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
           <div className="max-w-2xl mb-6 sm:mb-8">
-            <div className="text-xs font-semibold text-[#8F6D25] mb-2">Client Feedback</div>
+            <div className="text-xs font-semibold text-[#785A1D] mb-2">Client Feedback</div>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#162636]">Verified Traveller Outcomes</h2>
           </div>
 

@@ -171,7 +171,7 @@ export const DestinationsCarousel = React.memo(function DestinationsCarousel({
     >
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <div className="text-xs font-semibold text-[#8F6D25] mb-2">Global Country Dossiers</div>
+          <div className="text-xs font-semibold text-[#785A1D] mb-2">Global Country Dossiers</div>
           <h2 className="text-2xl sm:text-3xl font-bold text-[#162636]">
             Popular International Destinations
           </h2>
@@ -199,7 +199,7 @@ export const DestinationsCarousel = React.memo(function DestinationsCarousel({
 
           <Link
             to="/destinations"
-            className="inline-flex items-center gap-1.5 min-h-[40px] text-sm font-semibold text-[#162636] hover:text-[#8F6D25] whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-1.5 min-h-[40px] text-sm font-semibold text-[#162636] hover:text-[#785A1D] whitespace-nowrap shrink-0"
           >
             <span>View All {totalCount}</span>
             <ArrowRight className="w-4 h-4" />
@@ -255,11 +255,11 @@ export const DestinationsCarousel = React.memo(function DestinationsCarousel({
                         .slice(0, 3)
                         .join(' · ')}
                     </span>
-                    <span className="text-[11px] text-slate-400 shrink-0">{pad2(idx + 1)}</span>
+                    <span className="text-[11px] text-slate-600 shrink-0">{pad2(idx + 1)}</span>
                   </div>
                   <p className="text-sm text-slate-600 leading-relaxed line-clamp-2">{dest.tagline}</p>
                 </div>
-                <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-[#162636] group-hover:text-[#8F6D25]">
+                <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-[#162636] group-hover:text-[#785A1D]">
                   <span>Visa, Flights &amp; Guide</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                 </div>
