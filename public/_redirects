@@ -1,12 +1,1 @@
-# Force HTTPS & Canonical host enforcement (non-www single-hop 301)
-http://www.decentaviation.com/flights https://decentaviation.com/flight-booking 301!
-https://www.decentaviation.com/flights https://decentaviation.com/flight-booking 301!
-http://decentaviation.com/flights https://decentaviation.com/flight-booking 301!
 /flights /flight-booking 301
-
-http://decentaviation.com/* https://decentaviation.com/:splat 301!
-http://www.decentaviation.com/* https://decentaviation.com/:splat 301!
-https://www.decentaviation.com/* https://decentaviation.com/:splat 301!
-
-# Custom 404 for unknown URLs (prevents soft-200 broken URLs)
-/* /404.html 404
