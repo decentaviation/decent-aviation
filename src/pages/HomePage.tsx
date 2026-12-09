@@ -79,6 +79,30 @@ const HOME_FAQS: AccordionFaqItem[] = [
     answer:
       'Yes. Select PKR (default) or another preferred currency in the header or footer switcher to view indicative benchmarks, and receive a finalized written invoice from our Islamabad travel desk on +92 315 5377688.',
   },
+  {
+    category: 'Ticket Booking',
+    question: 'کیا میں ڈیسنٹ ایوی ایشن سے فلائٹ ٹکٹ، ہوٹل اور عمرہ پیکیج کا کوٹیشن حاصل کر سکتا ہوں؟',
+    answer:
+      'جی ہاں! آپ ہماری ویب سائٹ پر موجود بکنگ فارم کے ذریعے اپنے سفر کی تاریخیں، روٹ اور ہوٹل کی تفصیلات بھیج کر اپنا منفرد DAV ریفرنس کوڈ اور تحریری کوٹیشن حاصل کر سکتے ہیں، یا +92 315 5377688 پر رابطہ کر سکتے ہیں۔',
+  },
+  {
+    category: 'Visa Processing',
+    question: 'کیا ڈیسنٹ ایوی ایشن ویزا لگنے کی گارنٹی دیتا ہے یا صرف دستاویزات کی تیاری میں مدد کرتا ہے؟',
+    answer:
+      'ہم یو کے، یو ایس اے، کینیڈا، شینگن، آسٹریلیا اور ایشیا کے 45 سے زائد ممالک کے لیے مکمل دستاویزات، چیک لسٹ آڈٹ اور ٹریول پلان کی تیاری میں رہنمائی فراہم کرتے ہیں۔ ویزا کا حتمی فیصلہ ہمیشہ متعلقہ سفارت خانے کا ہوتا ہے۔',
+  },
+  {
+    category: 'Ticket Booking',
+    question: 'Decent Aviation se flight ticket, visa ya Umrah package kaise book kar sakte hain?',
+    answer:
+      'Aap website ke booking widget mein apni travel dates aur route submit karke foran DAV reference code aur written quotation hasil kar sakte hain, ya hamare Islamabad office (+92 315 5377688) par call/WhatsApp kar sakte hain.',
+  },
+  {
+    category: 'Travel & Umrah',
+    question: 'Kya Makkah aur Madinah ke liye customized Umrah packages aur Haram ke qareeb hotels mil sakte hain?',
+    answer:
+      'Ji bilkul. Aap Economy, Standard, Premium ya Luxury Umrah packages (flight ke saath ya sirf land/hotel) apni marzi ke mutabiq customize karwa sakte hain, jis mein Haram se paidal faasla aur Haramain rail transfer ki sahulat bhi shamil hoti hai.',
+  },
 ];
 
 const FEATURED_PACKAGE_BASE_USD: Record<string, number> = {
