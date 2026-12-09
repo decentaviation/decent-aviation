@@ -1896,6 +1896,7 @@ export function ThreeFlightGlobe({
       {/* Dedicated isolated WebGL canvas mount (100% unobstructed center & top-right) */}
       <div
         ref={mountRef}
+        role="region"
         aria-label="Interactive 3D Global Country & Airport Route Network"
         className="w-full h-full"
       />

@@ -386,7 +386,7 @@ export const DatePickerDropdown = React.memo(function DatePickerDropdown({
           </span>
           <ChevronDown
             aria-hidden="true"
-            className={`w-3.5 h-3.5 text-slate-400 transition-transform duration-150 ${
+            className={`w-3.5 h-3.5 text-slate-600 transition-transform duration-150 ${
               pickerMode === 'months' ? 'rotate-180 text-[#8F6D25]' : ''
             }`}
           />
@@ -450,7 +450,7 @@ export const DatePickerDropdown = React.memo(function DatePickerDropdown({
             {CALENDAR_HEADERS.map((wd) => (
               <div
                 key={wd}
-                className="h-7 flex items-center justify-center text-[11px] font-semibold text-slate-400"
+                className="h-7 flex items-center justify-center text-[11px] font-semibold text-slate-600"
               >
                 {wd}
               </div>
@@ -506,7 +506,7 @@ export const DatePickerDropdown = React.memo(function DatePickerDropdown({
                           : disabledDay
                             ? 'text-slate-300 cursor-not-allowed'
                             : !cell.inCurrentMonth
-                              ? 'text-slate-400 hover:bg-[#F3F6FA] hover:text-[#162636]'
+                              ? 'text-slate-600 hover:bg-[#F3F6FA] hover:text-[#162636]'
                               : isInRange
                                 ? 'text-[#162636] font-semibold hover:bg-[#DFC17B]/25'
                                 : isToday
@@ -600,12 +600,12 @@ export const DatePickerDropdown = React.memo(function DatePickerDropdown({
           <Calendar
             aria-hidden="true"
             className={`w-3.5 h-3.5 shrink-0 transition-colors ${
-              open ? 'text-[#8F6D25]' : value ? 'text-[#162636]' : 'text-slate-400 group-hover:text-slate-500'
+              open ? 'text-[#8F6D25]' : value ? 'text-[#162636]' : 'text-slate-600 group-hover:text-slate-500'
             }`}
           />
           <span
             className={`truncate tabular-nums ${
-              value ? 'text-[#162332] font-medium' : 'text-slate-400 font-normal'
+              value ? 'text-[#162332] font-medium' : 'text-slate-600 font-normal'
             }`}
           >
             {value ? formattedValue : placeholder}
@@ -615,7 +615,7 @@ export const DatePickerDropdown = React.memo(function DatePickerDropdown({
           <ChevronDown
             aria-hidden="true"
             className={`w-3.5 h-3.5 shrink-0 transition-transform duration-200 ease-out ${
-              open ? 'rotate-180 text-[#162636]' : 'text-slate-400 group-hover:text-slate-600'
+              open ? 'rotate-180 text-[#162636]' : 'text-slate-600 group-hover:text-slate-600'
             }`}
           />
         )}

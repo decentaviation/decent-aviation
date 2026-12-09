@@ -222,7 +222,7 @@ export function AccordionFaqSection({
                         <span
                           aria-hidden="true"
                           className={`font-mono text-xs font-semibold tabular-nums pt-0.5 shrink-0 ${
-                            isOpen ? 'text-[#8F6D25]' : 'text-slate-400'
+                            isOpen ? 'text-[#8F6D25]' : 'text-slate-600'
                           }`}
                         >
                           {indexLabel}
@@ -242,7 +242,7 @@ export function AccordionFaqSection({
                       <ChevronDown
                         aria-hidden="true"
                         className={`w-4 h-4 shrink-0 mt-1 transition-transform duration-200 ${
-                          isOpen ? 'rotate-180 text-[#8F6D25]' : 'text-slate-400'
+                          isOpen ? 'rotate-180 text-[#8F6D25]' : 'text-slate-600'
                         }`}
                       />
                     </button>
