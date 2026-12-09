@@ -103,6 +103,12 @@ const HOME_FAQS: AccordionFaqItem[] = [
     answer:
       'Ji bilkul. Aap Economy, Standard, Premium ya Luxury Umrah packages (flight ke saath ya sirf land/hotel) apni marzi ke mutabiq customize karwa sakte hain, jis mein Haram se paidal faasla aur Haramain rail transfer ki sahulat bhi shamil hoti hai.',
   },
+  {
+    category: 'Ticket Booking',
+    question: 'How can I get a cheap ticket, sasta ticket, or the best flight rate from an expert travel agent?',
+    answer:
+      'Submit your route and dates in our booking widget to compare cheap fares, low class fares, Economy, and Business Class flight tickets across 6,074+ airports. Our expert travel agents verify live airline tariffs to lock in the best ticket price with transparent baggage and refund rules.',
+  },
 ];
 
 const FEATURED_PACKAGE_BASE_USD: Record<string, number> = {

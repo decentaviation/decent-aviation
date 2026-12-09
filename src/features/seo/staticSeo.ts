@@ -102,7 +102,7 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
     canonicalPath: '/',
     title: 'Decent Aviation — Flights, Visa Guides, Umrah & Hotels',
     description:
-      'International flight quotes across 6,074+ airports, visa consultancy for 45+ destinations, Makkah & Madinah Umrah packages, and hotel bookings.',
+      'Book cheap flight tickets, sasta tickets, and low class fares at the best flight rates and best ticket prices across 6,074+ airports with an expert travel agent, plus visa consultancy and Umrah packages.',
     h1: 'Explore the World. Travel Without Limits.',
     eyebrow: 'International Travel & Aviation Advisory',
     lead: 'Decent Aviation coordinates worldwide flight bookings, structured visa documentation checklists across 45 destinations, Makkah & Madinah Umrah journeys, and verified international hotel reservations.',
@@ -173,7 +173,7 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
     canonicalPath: '/flight-booking',
     title: 'International & Domestic Flights | Decent Aviation',
     description:
-      'Your trusted flight specialists for one-way, return, multi-city, business class, domestic, group, and corporate travel quotes across 6,074+ airports.',
+      'Book flight tickets, cheap tickets, sasta tickets, and low class fares at the best flight rates and best ticket prices with an expert travel agent across 6,074+ airports.',
     h1: 'International & Domestic Flight Reservations',
     eyebrow: 'Live Airline Tariff & Multi-City Desk',
     lead: 'Compare Economy, Premium Economy, Business Class, First Class, and multi-city open-jaw flight itineraries across 6,074+ global airports with dedicated ticketing specialists.',
@@ -217,7 +217,7 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
     canonicalPath: '/flight-booking',
     title: 'International & Domestic Flights | Decent Aviation',
     description:
-      'Your trusted flight specialists for one-way, return, multi-city, business class, domestic, group, and corporate travel quotes across 6,074+ airports.',
+      'Book flight tickets, cheap tickets, sasta tickets, and low class fares at the best flight rates and best ticket prices with an expert travel agent across 6,074+ airports.',
     h1: 'International & Domestic Flight Reservations',
     eyebrow: 'Live Airline Tariff & Multi-City Desk',
     lead: 'Request verified airline quotes for one-way, return, multi-city, Business Class, First Class, family, and corporate routes across more than 6,074 airports worldwide.',
