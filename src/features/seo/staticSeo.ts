@@ -888,7 +888,7 @@ export function buildSemanticRootFallbackHtml(seo: StaticPageSeoInput): string {
     (b) => `<a href="/blog/${escapeHtml(b.slug)}">${escapeHtml(b.title)}</a>`
   ).join(' · ');
 
-  return `<div class="max-w-5xl mx-auto px-4 py-8 text-[#162332] bg-[#F6F4EF]">
+  return `<div class="sr-only max-w-5xl mx-auto px-4 py-8 text-[#162332] bg-[#F6F4EF]">
       <header class="border-b border-slate-200 pb-4 mb-6">
         <p><a href="/" aria-label="Decent Aviation Home"><strong>Decent Aviation</strong></a> — ${escapeHtml(DEFAULT_SITE_SETTINGS.phone)} · <a href="mailto:${escapeHtml(DEFAULT_SITE_SETTINGS.email)}">${escapeHtml(DEFAULT_SITE_SETTINGS.email)}</a></p>
         <nav aria-label="Primary Navigation">${navLinks}</nav>
