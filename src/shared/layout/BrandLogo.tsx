@@ -36,7 +36,7 @@ export function BrandLogo({ size = 'sm', className = '' }: BrandLogoProps) {
     <span className={`inline-flex items-center gap-2 sm:gap-2.5 select-none shrink-0 ${className}`}>
       {!imgFailed ? (
         <img
-          src="/assets/brand/decent-aviation-emblem.png"
+          src="/assets/brand/decent-aviation-emblem.webp"
           alt=""
           aria-hidden="true"
           width={220}
