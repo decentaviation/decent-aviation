@@ -830,6 +830,7 @@ export function buildJsonLdSchemas(
       mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
       author: {
         '@type': isNamedAuthor ? 'Person' : 'Organization',
+        ...(!isNamedAuthor ? { '@id': orgId } : {}),
         name: authorName,
         ...(isNamedAuthor ? { jobTitle: seo.articleSchema.author.split(',')[1]?.trim() } : {}),
       },
