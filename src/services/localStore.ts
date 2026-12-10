@@ -376,11 +376,11 @@ export const localStore = {
     });
 
     const serviceLabelMap: Record<string, string> = {
-      flight: '\u2708\uFE0F Flight Reservation',
-      visa: '\u{1F6C2} Visa Consultancy',
-      umrah: '\u{1F54B} Umrah Package',
-      hotel: '\u{1F3E8} Hotel Reservation',
-      general: '\u{1F4AC} General Travel Enquiry',
+      flight: '\u2708 Flight Reservation',
+      visa: '\u2605 Visa Consultancy',
+      umrah: '\u2605 Umrah Package',
+      hotel: '\u2605 Hotel Reservation',
+      general: '\u2605 General Travel Enquiry',
     };
     const pageNameMap: Record<string, string> = {
       '/': 'Home Page',
@@ -403,15 +403,15 @@ export const localStore = {
 
     const serviceLabel = serviceLabelMap[input.serviceType] || input.serviceType.toUpperCase();
     const whatsappMessage = [
-      `Assalam-o-Alaikum *${db.siteSettings.companyName}* \u{1F44B}`,
+      `Assalam-o-Alaikum *${db.siteSettings.companyName}*,`,
       `I would like to request a quotation for *${serviceLabel}*.`,
       '',
-      `\u{1F4CC} *Reference:* ${referenceCode}`,
-      `\u{1F464} *Name:* ${customerName}`,
-      ...(input.whatsapp ? [`\u{1F4DE} *Phone:* ${input.whatsapp}`] : []),
-      ...(input.email ? [`\u{1F4E7} *Email:* ${input.email}`] : []),
-      `\u{1F310} *Source Page:* ${sourcePageName}`,
-      `\u{1F4DD} *Details:* ${newEnquiry.summary}`,
+      `\u25B8 *Reference:* ${referenceCode}`,
+      `\u25B8 *Name:* ${customerName}`,
+      ...(input.whatsapp ? [`\u25B8 *Phone:* ${input.whatsapp}`] : []),
+      ...(input.email ? [`\u25B8 *Email:* ${input.email}`] : []),
+      `\u25B8 *Source Page:* ${sourcePageName}`,
+      `\u25B8 *Details:* ${newEnquiry.summary}`,
       '',
       `Please share the best available options & fare details. Thank you!`,
     ].join('\n');
