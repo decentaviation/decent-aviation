@@ -256,6 +256,15 @@ export function Footer() {
             >
               IG: {siteSettings.instagramHandle || '@decent_aviation'}
             </a>
+            <span aria-hidden="true" className="text-[#DEC17E]/40 mx-1.5">·</span>
+            <a
+              href="https://www.google.com/search?sca_esv=181bd26031b750bc&sxsrf=AKL5yDjPiR7nlSDwfuCYOa4MBFLKBqEVeg%3A1796896592491&q=Decent%20Aviation&stick=H4sIAAAAAAAAAONgU1IxqDC2SElLSjMwt0hMSTYyTDa1MqhINEyxTLM0tDBLSU0yTDFdxMrvkpqcmlei4FiWmViSmZ8HAMdmwaw6AAAA&mat=CQWmwyqMN0h4&ved=2ahUKEwi3pd-4yciYAxUOzwIHHQNOFfoQrMcEegQIHxAC"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#F4E5BE] transition-colors"
+            >
+              Google Reviews
+            </a>
           </p>
         </div>
 
