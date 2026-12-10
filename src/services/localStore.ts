@@ -375,7 +375,23 @@ export const localStore = {
       analytics: nextAnalytics,
     });
 
-    const whatsappMessage = `Hello ${db.siteSettings.companyName}, I submitted enquiry ${referenceCode} (${input.serviceType.toUpperCase()}): ${newEnquiry.summary}. Name: ${customerName}.`;
+    const serviceLabelMap: Record<string, string> = {
+      flight: 'Flight Reservation',
+      visa: 'Visa Consultancy',
+      umrah: 'Umrah Package',
+      hotel: 'Hotel Reservation',
+      general: 'General Travel Enquiry',
+    };
+    const serviceLabel = serviceLabelMap[input.serviceType] || input.serviceType.toUpperCase();
+    const whatsappMessage = [
+      `Assalam-o-Alaikum *${db.siteSettings.companyName}*,`,
+      `I would like to follow up on my *${serviceLabel}* request.`,
+      '',
+      `*Reference:* ${referenceCode}`,
+      `*Name:* ${customerName}`,
+      `*Page:* ${input.sourcePath || '/'}`,
+      `*Details:* ${newEnquiry.summary}`,
+    ].join('\n');
     const whatsappUrl = buildWhatsappUrl(db.siteSettings.whatsappNumber, whatsappMessage);
 
     return {
