@@ -86,20 +86,6 @@ export function ContactPage() {
     }
     setResult({ referenceCode: data.referenceCode, whatsappUrl: data.whatsappUrl });
     trackEvent('contact_form_submit', data.referenceCode, '/contact');
-    void fetch('/api/enquiry', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        referenceCode: data.referenceCode,
-        service: topic.toUpperCase(),
-        name: name.trim(),
-        phone: whatsapp.trim() || 'N/A',
-        email: email.trim() || 'N/A',
-        message: message.trim(),
-        honeypot,
-        submittedAfterMs: Date.now() - mountedAtRef.current,
-      }),
-    }).catch(() => {});
     if (data.whatsappUrl) {
       window.open(data.whatsappUrl, '_blank', 'noopener,noreferrer');
     }

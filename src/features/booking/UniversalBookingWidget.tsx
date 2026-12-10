@@ -273,20 +273,6 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
       whatsappUrl: data.whatsappUrl,
     });
     trackEvent('widget_submission', `${serviceType}:${data.referenceCode}`, pathname);
-    void fetch('/api/enquiry', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        referenceCode: data.referenceCode,
-        service: serviceType.toUpperCase(),
-        name: contactInfo.fullName || 'Guest',
-        phone: contactInfo.whatsapp || 'N/A',
-        email: contactInfo.email || 'N/A',
-        summary,
-        honeypot,
-        submittedAfterMs: Date.now() - mountedAtRef.current,
-      }),
-    }).catch(() => {});
     if (data.whatsappUrl) {
       window.open(data.whatsappUrl, '_blank', 'noopener,noreferrer');
     }
