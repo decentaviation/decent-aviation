@@ -273,11 +273,10 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
       whatsappUrl: data.whatsappUrl,
     });
     trackEvent('widget_submission', `${serviceType}:${data.referenceCode}`, pathname);
-    void fetch('https://formsubmit.co/ajax/query@decentaviation.com', {
+    void fetch('/api/enquiry', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        _subject: `Travel Enquiry [${data.referenceCode}] - ${serviceType.toUpperCase()}`,
         referenceCode: data.referenceCode,
         service: serviceType.toUpperCase(),
         name: contactInfo.fullName || 'Guest',

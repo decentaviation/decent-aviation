@@ -86,12 +86,12 @@ export function ContactPage() {
     }
     setResult({ referenceCode: data.referenceCode, whatsappUrl: data.whatsappUrl });
     trackEvent('contact_form_submit', data.referenceCode, '/contact');
-    void fetch('https://formsubmit.co/ajax/query@decentaviation.com', {
+    void fetch('/api/enquiry', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        _subject: `Travel Query [${data.referenceCode}] - ${name.trim()}`,
         referenceCode: data.referenceCode,
+        service: topic.toUpperCase(),
         name: name.trim(),
         phone: whatsapp.trim() || 'N/A',
         email: email.trim() || 'N/A',
