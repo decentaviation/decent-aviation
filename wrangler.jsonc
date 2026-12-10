@@ -1,10 +1,8 @@
 {
   "name": "decent-aviation",
-  "main": "worker/index.ts",
   "compatibility_date": "2026-12-09",
   "assets": {
     "directory": "./dist",
-    "binding": "ASSETS",
     "not_found_handling": "404-page"
   },
   "observability": {
