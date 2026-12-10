@@ -385,12 +385,16 @@ export const localStore = {
     const serviceLabel = serviceLabelMap[input.serviceType] || input.serviceType.toUpperCase();
     const whatsappMessage = [
       `Assalam-o-Alaikum *${db.siteSettings.companyName}* 👋`,
-      `I would like to follow up on my *${serviceLabel}* request.`,
+      `I would like to request a quotation for *${serviceLabel}*.`,
       '',
       `📌 *Reference:* ${referenceCode}`,
       `👤 *Name:* ${customerName}`,
-      `🌐 *Page:* ${input.sourcePath || '/'}`,
+      ...(input.whatsapp ? [`📞 *Phone:* ${input.whatsapp}`] : []),
+      ...(input.email ? [`📧 *Email:* ${input.email}`] : []),
+      `🌐 *Source Page:* ${input.sourcePath || '/'}`,
       `📝 *Details:* ${newEnquiry.summary}`,
+      '',
+      `Please share the best available options & fare details. Thank you!`,
     ].join('\n');
     const whatsappUrl = buildWhatsappUrl(db.siteSettings.whatsappNumber, whatsappMessage);
 
