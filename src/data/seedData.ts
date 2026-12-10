@@ -10,7 +10,7 @@ import {
 export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   companyName: 'Decent Aviation',
   whatsappNumber: '+923155377688',
-  email: 'decentaviation@gmail.com',
+  email: 'query@decentaviation.com',
   phone: '+92 315 5377688',
   officeAddress:
     'Office # 02-B, Mezzanine Floor, Fayyaz Plaza, Fazal E Haq Road, Blue Area (Near PIA Head Office), Islamabad, Pakistan',
