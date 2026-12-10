@@ -285,6 +285,9 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
         summary,
       }),
     }).catch(() => {});
+    if (data.whatsappUrl) {
+      window.open(data.whatsappUrl, '_blank', 'noopener,noreferrer');
+    }
   };
 
   const handleFlightSubmit = (e: React.FormEvent) => {

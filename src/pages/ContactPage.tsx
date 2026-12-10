@@ -98,6 +98,9 @@ export function ContactPage() {
         message: message.trim(),
       }),
     }).catch(() => {});
+    if (data.whatsappUrl) {
+      window.open(data.whatsappUrl, '_blank', 'noopener,noreferrer');
+    }
   };
 
   return (
