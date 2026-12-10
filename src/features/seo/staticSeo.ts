@@ -732,7 +732,8 @@ export function buildJsonLdSchemas(
         'https://www.google.com/search?sca_esv=181bd26031b750bc&sxsrf=AKL5yDjPiR7nlSDwfuCYOa4MBFLKBqEVeg%3A1796896592491&q=Decent%20Aviation&stick=H4sIAAAAAAAAAONgU1IxqDC2SElLSjMwt0hMSTYyTDa1MqhINEyxTLM0tDBLSU0yTDFdxMrvkpqcmlei4FiWmViSmZ8HAMdmwaw6AAAA&mat=CQWmwyqMN0h4&ved=2ahUKEwi3pd-4yciYAxUOzwIHHQNOFfoQrMcEegQIHxAC',
       ],
       openingHours: 'Mo-Sa 09:00-20:00',
-      areaServed: 'Worldwide',
+      priceRange: '$$',
+      areaServed: ['Islamabad', 'Rawalpindi', 'Pakistan', 'Worldwide'],
       contactPoint: {
         '@type': 'ContactPoint',
         telephone: DEFAULT_SITE_SETTINGS.phone,
