@@ -29,6 +29,7 @@ import { HeroBackdropEngine } from '../components/HeroBackdropEngine.tsx';
 import { BackgroundBeams } from '../shared/ui/aceternity.tsx';
 import { BlurFade, BorderBeam, Marquee, NumberTicker } from '../shared/ui/magic-ui.tsx';
 import { Magnet, SplitText, SpotlightCard } from '../shared/ui/react-bits.tsx';
+import { OfficeLocationMap } from '../components/OfficeLocationMap.tsx';
 
 const HOME_FAQS: AccordionFaqItem[] = [
   {
@@ -586,6 +587,8 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <OfficeLocationMap />
 
       <AccordionFaqSection
         eyebrow="Frequently Asked Questions"
