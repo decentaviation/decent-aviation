@@ -273,11 +273,19 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
       whatsappUrl: data.whatsappUrl,
     });
     trackEvent('widget_submission', `${serviceType}:${data.referenceCode}`, pathname);
-    const subject = encodeURIComponent(`Travel Enquiry [${data.referenceCode}] - ${serviceType.toUpperCase()}`);
-    const body = encodeURIComponent(
-      `Reference: ${data.referenceCode}\nService: ${serviceType.toUpperCase()}\nName: ${name}\nPhone: ${phone}\nEmail: ${email || 'N/A'}\n\nSummary:\n${summary}`,
-    );
-    window.location.href = `mailto:query@decentaviation.com?subject=${subject}&body=${body}`;
+    void fetch('https://formsubmit.co/ajax/query@decentaviation.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        _subject: `Travel Enquiry [${data.referenceCode}] - ${serviceType.toUpperCase()}`,
+        referenceCode: data.referenceCode,
+        service: serviceType.toUpperCase(),
+        name,
+        phone,
+        email: email || 'N/A',
+        summary,
+      }),
+    }).catch(() => {});
   };
 
   const handleFlightSubmit = (e: React.FormEvent) => {
