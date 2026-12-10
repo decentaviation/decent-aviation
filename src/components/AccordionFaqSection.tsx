@@ -233,7 +233,10 @@ export function AccordionFaqSection({
                               {item.category}
                             </div>
                           )}
-                          <span className="block text-sm sm:text-base font-semibold text-[#162636] leading-snug">
+                          <span
+                            dir={/[\u0600-\u06FF]/.test(item.question) ? 'rtl' : undefined}
+                            className="block text-sm sm:text-base font-semibold text-[#162636] leading-snug"
+                          >
                             {item.question}
                           </span>
                         </div>
