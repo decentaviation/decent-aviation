@@ -96,6 +96,8 @@ export function ContactPage() {
         phone: whatsapp.trim() || 'N/A',
         email: email.trim() || 'N/A',
         message: message.trim(),
+        honeypot,
+        submittedAfterMs: Date.now() - mountedAtRef.current,
       }),
     }).catch(() => {});
     if (data.whatsappUrl) {

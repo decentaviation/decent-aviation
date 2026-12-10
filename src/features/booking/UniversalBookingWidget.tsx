@@ -283,6 +283,8 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
         phone: contactInfo.whatsapp || 'N/A',
         email: contactInfo.email || 'N/A',
         summary,
+        honeypot,
+        submittedAfterMs: Date.now() - mountedAtRef.current,
       }),
     }).catch(() => {});
     if (data.whatsappUrl) {
