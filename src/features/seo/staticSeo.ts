@@ -729,6 +729,7 @@ export function buildJsonLdSchemas(
       sameAs: [
         DEFAULT_SITE_SETTINGS.facebookUrl || 'https://www.facebook.com/DecentAviation',
         DEFAULT_SITE_SETTINGS.instagramUrl || 'https://www.instagram.com/decent_aviation/',
+        'https://www.google.com/search?sca_esv=181bd26031b750bc&sxsrf=AKL5yDjPiR7nlSDwfuCYOa4MBFLKBqEVeg%3A1796896592491&q=Decent%20Aviation&stick=H4sIAAAAAAAAAONgU1IxqDC2SElLSjMwt0hMSTYyTDa1MqhINEyxTLM0tDBLSU0yTDFdxMrvkpqcmlei4FiWmViSmZ8HAMdmwaw6AAAA&mat=CQWmwyqMN0h4&ved=2ahUKEwi3pd-4yciYAxUOzwIHHQNOFfoQrMcEegQIHxAC',
       ],
       openingHours: 'Mo-Sa 09:00-20:00',
       areaServed: 'Worldwide',
