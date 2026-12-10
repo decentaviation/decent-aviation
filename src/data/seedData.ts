@@ -507,6 +507,11 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
         answer: 'Not always. Some promotional Economy or Basic fares only include cabin baggage, so always verify the baggage allowance before confirming your cheap ticket.',
       },
     ],
+    relatedDestinations: ['uk-visa', 'uae-dubai', 'turkey-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'Hotel Reservations', path: '/hotel-booking' },
+    ],
   },
   {
     slug: 'uk-evisa-and-travel-updates-2026-guide',
@@ -543,6 +548,11 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
         question: 'Do I still need to carry a physical BRP when travelling to the UK in 2026?',
         answer: 'No, physical BRPs have been replaced by digital UK eVisas. Ensure your current passport is linked to your UKVI account before travel.',
       },
+    ],
+    relatedDestinations: ['uk-visa', 'schengen-visa'],
+    relatedServices: [
+      { label: 'UK Visa Consultancy', path: '/visa-services' },
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
     ],
   },
 ];
