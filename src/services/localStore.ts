@@ -376,23 +376,42 @@ export const localStore = {
     });
 
     const serviceLabelMap: Record<string, string> = {
-      flight: '✈️ Flight Reservation',
-      visa: '🛂 Visa Consultancy',
-      umrah: '🕋 Umrah Package',
-      hotel: '🏨 Hotel Reservation',
-      general: '💬 General Travel Enquiry',
+      flight: '\u2708\uFE0F Flight Reservation',
+      visa: '\u{1F6C2} Visa Consultancy',
+      umrah: '\u{1F54B} Umrah Package',
+      hotel: '\u{1F3E8} Hotel Reservation',
+      general: '\u{1F4AC} General Travel Enquiry',
     };
+    const pageNameMap: Record<string, string> = {
+      '/': 'Home Page',
+      '/flight-booking': 'Flight Booking',
+      '/flights': 'Flights',
+      '/visa-services': 'Visa Consultancy',
+      '/umrah-packages': 'Umrah Packages',
+      '/hotel-booking': 'Hotel Reservations',
+      '/destinations': 'Destinations Directory',
+      '/contact': 'Contact Us',
+      '/about': 'About Us',
+      '/blog': 'Travel Blog',
+    };
+    const rawPath = (input.sourcePath || '/').split('?')[0];
+    const sourcePageName =
+      pageNameMap[rawPath] ||
+      (rawPath.startsWith('/destinations/')
+        ? `Destination Guide (${rawPath.replace('/destinations/', '')})`
+        : rawPath);
+
     const serviceLabel = serviceLabelMap[input.serviceType] || input.serviceType.toUpperCase();
     const whatsappMessage = [
-      `Assalam-o-Alaikum *${db.siteSettings.companyName}* 👋`,
+      `Assalam-o-Alaikum *${db.siteSettings.companyName}* \u{1F44B}`,
       `I would like to request a quotation for *${serviceLabel}*.`,
       '',
-      `📌 *Reference:* ${referenceCode}`,
-      `👤 *Name:* ${customerName}`,
-      ...(input.whatsapp ? [`📞 *Phone:* ${input.whatsapp}`] : []),
-      ...(input.email ? [`📧 *Email:* ${input.email}`] : []),
-      `🌐 *Source Page:* ${input.sourcePath || '/'}`,
-      `📝 *Details:* ${newEnquiry.summary}`,
+      `\u{1F4CC} *Reference:* ${referenceCode}`,
+      `\u{1F464} *Name:* ${customerName}`,
+      ...(input.whatsapp ? [`\u{1F4DE} *Phone:* ${input.whatsapp}`] : []),
+      ...(input.email ? [`\u{1F4E7} *Email:* ${input.email}`] : []),
+      `\u{1F310} *Source Page:* ${sourcePageName}`,
+      `\u{1F4DD} *Details:* ${newEnquiry.summary}`,
       '',
       `Please share the best available options & fare details. Thank you!`,
     ].join('\n');
