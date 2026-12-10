@@ -273,6 +273,11 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
       whatsappUrl: data.whatsappUrl,
     });
     trackEvent('widget_submission', `${serviceType}:${data.referenceCode}`, pathname);
+    const subject = encodeURIComponent(`Travel Enquiry [${data.referenceCode}] - ${serviceType.toUpperCase()}`);
+    const body = encodeURIComponent(
+      `Reference: ${data.referenceCode}\nService: ${serviceType.toUpperCase()}\nName: ${name}\nPhone: ${phone}\nEmail: ${email || 'N/A'}\n\nSummary:\n${summary}`,
+    );
+    window.location.href = `mailto:query@decentaviation.com?subject=${subject}&body=${body}`;
   };
 
   const handleFlightSubmit = (e: React.FormEvent) => {

@@ -86,6 +86,11 @@ export function ContactPage() {
     }
     setResult({ referenceCode: data.referenceCode, whatsappUrl: data.whatsappUrl });
     trackEvent('contact_form_submit', data.referenceCode, '/contact');
+    const subject = encodeURIComponent(`Travel Query [${data.referenceCode}] - ${name.trim()}`);
+    const body = encodeURIComponent(
+      `Reference: ${data.referenceCode}\nName: ${name.trim()}\nPhone: ${phone.trim()}\nEmail: ${email.trim() || 'N/A'}\n\nMessage:\n${message.trim()}`,
+    );
+    window.location.href = `mailto:query@decentaviation.com?subject=${subject}&body=${body}`;
   };
 
   return (
