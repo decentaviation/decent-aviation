@@ -483,24 +483,18 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
       'Comparing Low Class Fares vs. Flexible Tariffs',
       'Why Working with an Expert Travel Agent Saves Money',
     ],
-    content: [
+    sections: [
       {
         heading: 'Timing Your Booking Window',
-        paragraphs: [
-          'Finding a genuine sasta ticket or cheap fare requires looking beyond headline search prices. Low class fares often exclude checked baggage or carry strict non-refundable penalties.',
-        ],
+        body: 'Finding a genuine sasta ticket or cheap fare requires looking beyond headline search prices. Low class fares often exclude checked baggage or carry strict non-refundable penalties.',
       },
       {
         heading: 'Comparing Low Class Fares vs. Flexible Tariffs',
-        paragraphs: [
-          'By comparing live airline inventory across nearby hubs and mid-week departures, an expert travel agent can often secure a lower total ticket price with better transit times and clear baggage rules.',
-        ],
+        body: 'By comparing live airline inventory across nearby hubs and mid-week departures, an expert travel agent can often secure a lower total ticket price with better transit times and clear baggage rules.',
       },
       {
         heading: 'Why Working with an Expert Travel Agent Saves Money',
-        paragraphs: [
-          'Before issuing any flight ticket, always request a written fare breakdown showing checked bag allowance, date-change fees, and refundability.',
-        ],
+        body: 'Before issuing any flight ticket, always request a written fare breakdown showing checked bag allowance, date-change fees, and refundability.',
       },
     ],
     faqs: [
@@ -530,24 +524,18 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
       'Linking Your Current Passport to UKVI',
       'Pre-Departure Airline Boarding Checks',
     ],
-    content: [
+    sections: [
       {
         heading: 'Transition from BRP to UK eVisa',
-        paragraphs: [
-          'The UK has transitioned physical Biometric Residence Permits (BRPs) and vignette stickers to digital UK eVisa records accessed via your UKVI account.',
-        ],
+        body: 'The UK has transitioned physical Biometric Residence Permits (BRPs) and vignette stickers to digital UK eVisa records accessed via your UKVI account.',
       },
       {
         heading: 'Linking Your Current Passport to UKVI',
-        paragraphs: [
-          'Before flying to London, Manchester, or Birmingham, ensure your current passport number is linked inside your UKVI profile and generate a share code if requested.',
-        ],
+        body: 'Before flying to London, Manchester, or Birmingham, ensure your current passport number is linked inside your UKVI profile and generate a share code if requested.',
       },
       {
         heading: 'Pre-Departure Airline Boarding Checks',
-        paragraphs: [
-          'Airlines verify digital immigration status electronically at check-in, so keeping your UKVI details up to date prevents last-minute boarding issues.',
-        ],
+        body: 'Airlines verify digital immigration status electronically at check-in, so keeping your UKVI details up to date prevents last-minute boarding issues.',
       },
     ],
     faqs: [
