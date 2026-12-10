@@ -386,7 +386,7 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
     }
     setErrors({});
 
-    const summary = `${umrah.packageOption} (${umrah.duration}, ${umrah.flightIncluded}) from ${umrah.departureCity} — ${umrah.adults}A/${umrah.children}C/${umrah.infants}I`;
+    const summary = `${umrah.packageOption} (${umrah.duration}, ${umrah.flightIncluded}) from ${umrah.departureCity} | Departure: ${umrah.preferredDepartureDate} — ${umrah.adults}A/${umrah.children}C/${umrah.infants}I`;
     submitEnquiry('umrah', umrah.applicantName, umrah.whatsapp, umrah.email, summary, { ...umrah });
   };
 
