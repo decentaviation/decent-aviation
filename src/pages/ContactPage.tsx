@@ -93,7 +93,7 @@ export function ContactPage() {
         _subject: `Travel Query [${data.referenceCode}] - ${name.trim()}`,
         referenceCode: data.referenceCode,
         name: name.trim(),
-        phone: phone.trim(),
+        phone: whatsapp.trim() || 'N/A',
         email: email.trim() || 'N/A',
         message: message.trim(),
       }),

@@ -472,7 +472,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
     title: 'How to Find Cheap Flight Tickets, Sasta Tickets & the Best Flight Rates in 2026',
     seoTitle: 'Cheap Flight Tickets & Best Flight Rates (2026) | Decent Aviation',
     metaDescription: 'Learn how an expert travel agent secures cheap fares, low class fares, sasta tickets, and the best ticket prices across 6,074+ international airports.',
-    category: 'Flight Tips',
+    category: 'Flight Booking Tips',
     author: 'Decent Aviation Airfare Desk',
     publishedAt: '2026-12-09',
     updatedAt: '2026-12-09',
@@ -483,8 +483,6 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
       'Comparing Low Class Fares vs. Flexible Tariffs',
       'Why Working with an Expert Travel Agent Saves Money',
     ],
-    excerpt:
-      'Practical strategies to lock in cheap tickets, low class fares, and the best flight rates without hidden baggage or date-change penalties.',
     content: [
       {
         heading: 'Timing Your Booking Window',
@@ -532,8 +530,6 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
       'Linking Your Current Passport to UKVI',
       'Pre-Departure Airline Boarding Checks',
     ],
-    excerpt:
-      'Essential 2026 update on UK eVisa digital immigration status, linking your passport to your UKVI account, and avoiding airline boarding delays.',
     content: [
       {
         heading: 'Transition from BRP to UK eVisa',

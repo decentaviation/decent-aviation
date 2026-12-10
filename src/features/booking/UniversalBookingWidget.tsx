@@ -280,9 +280,9 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
         _subject: `Travel Enquiry [${data.referenceCode}] - ${serviceType.toUpperCase()}`,
         referenceCode: data.referenceCode,
         service: serviceType.toUpperCase(),
-        name,
-        phone,
-        email: email || 'N/A',
+        name: contactInfo.fullName || 'Guest',
+        phone: contactInfo.whatsapp || 'N/A',
+        email: contactInfo.email || 'N/A',
         summary,
       }),
     }).catch(() => {});
