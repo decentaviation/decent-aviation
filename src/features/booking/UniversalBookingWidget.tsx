@@ -320,10 +320,17 @@ export function UniversalBookingWidget({ mode }: UniversalBookingWidgetProps) {
 
     const routeLabel =
       flights.tripType === 'Multi-City'
-        ? flights.multiCitySegments.map((s) => `${s.from} → ${s.to}`).join(' / ')
+        ? flights.multiCitySegments.map((s) => `${s.from} → ${s.to} (${s.date || 'Flexible'})`).join(' / ')
         : `${flights.from} → ${flights.to}`;
 
-    const summary = `${flights.tripType} ${flights.travelClass}: ${routeLabel} (${flights.adults}A${
+    const datesLabel =
+      flights.tripType === 'Multi-City'
+        ? ''
+        : ` | Dates: ${flights.departureDate || 'Flexible'}${
+            flights.tripType === 'Round Trip' && flights.returnDate ? ` to ${flights.returnDate}` : ''
+          }`;
+
+    const summary = `${flights.tripType} ${flights.travelClass}: ${routeLabel}${datesLabel} (${flights.adults}A${
       flights.children ? `, ${flights.children}C` : ''
     }${flights.infants ? `, ${flights.infants}I` : ''})`;
 
