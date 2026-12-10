@@ -9,6 +9,7 @@ import {
 import { useSiteData } from '../context/SiteDataContext.tsx';
 import { EMAIL_REGEX, isValidPhone, localStore } from '../services/localStore.ts';
 import { SelectDropdown, type SelectOption } from '../shared/ui/SelectDropdown.tsx';
+import { OfficeLocationMap } from '../components/OfficeLocationMap.tsx';
 
 const DEPARTMENT_OPTIONS: SelectOption[] = [
   { value: 'flight', label: 'Flight Specialists', description: 'Airfares, routing & cabin upgrades' },
@@ -337,6 +338,8 @@ export function ContactPage() {
           )}
         </div>
       </section>
+
+      <OfficeLocationMap />
 
       <AeoFaqSection
         heading="Contact & Support Questions"
