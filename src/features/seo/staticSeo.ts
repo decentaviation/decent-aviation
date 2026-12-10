@@ -103,8 +103,8 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
     title: 'Decent Aviation — Flights, Visa Guides, Umrah & Hotels',
     description:
       'Book cheap flight tickets, sasta tickets, and low class fares at the best flight rates and best ticket prices across 6,074+ airports with an expert travel agent, plus visa consultancy and Umrah packages.',
-    h1: 'Explore the World. Travel Without Limits.',
-    eyebrow: 'International Travel & Aviation Advisory',
+    h1: 'Book Cheap Flights, Visas & Umrah Packages',
+    eyebrow: 'Trusted Flight, Visa & Umrah Agency — Islamabad',
     lead: 'Decent Aviation coordinates worldwide flight bookings, structured visa documentation checklists across 45 destinations, Makkah & Madinah Umrah journeys, and verified international hotel reservations.',
     highlights: [
       'Worldwide airfare quotations across 6,074+ airports and multi-city open-jaw routing',

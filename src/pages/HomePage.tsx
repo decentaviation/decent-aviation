@@ -559,9 +559,9 @@ export function HomePage() {
           <BackgroundBeams className="opacity-45" />
           <BorderBeam />
           <div className="relative z-10 space-y-2 max-w-xl">
-            <h2 className="text-2xl sm:text-3xl font-bold">Ready to Coordinate Your Next Itinerary?</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold">Ready to Book Your Next Trip?</h2>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              Connect with our flight, visa, Umrah, or hotel advisors for a transparent written quotation.
+              Message our flight, visa, Umrah, or hotel team for a clear price quote with no hidden charges.
             </p>
           </div>
           <div className="relative z-10 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3 shrink-0">
