@@ -100,6 +100,63 @@ const POPULAR_CORRIDORS: CorridorRouteItem[] = [
   { id: 'dxb-nrt', from: 'Dubai (DXB)', to: 'Tokyo Narita (NRT)', fromCode: 'DXB', toCode: 'NRT', baseUsd: 940, duration: '~9h 50m non-stop', note: 'Direct East Asia long-haul corridor' },
 ];
 
+const AIRLINE_POLICIES = [
+  {
+    name: 'PIA (Pakistan International Airlines)',
+    type: 'Full-Service · Domestic & International',
+    baggage: '30–40 kg checked (20 kg domestic) · 7 kg hand carry · 5L Zamzam on Umrah',
+    policy: 'Refundable & changeable per fare family; date change fee + fare difference applies',
+  },
+  {
+    name: 'Airblue',
+    type: 'Domestic & Gulf Carrier',
+    baggage: '20–30 kg on Value/Flex · 7 kg hand carry (Basic may exclude checked bag)',
+    policy: 'Online & agent reissue available before departure; no-show penalties apply',
+  },
+  {
+    name: 'AirSial',
+    type: 'Domestic & Saudi/UAE Carrier',
+    baggage: '20–30 kg checked · 7 kg hand carry',
+    policy: 'Standard domestic & Gulf change/refund rules per booking class',
+  },
+  {
+    name: 'Fly Jinnah & Air Arabia',
+    type: 'Low-Cost Carriers',
+    baggage: '10 kg hand carry on Basic; 20–30 kg checked bag on Value/Extra bundles',
+    policy: 'Non-refundable base fare; credit/reissue allowed up to 24h before departure with fee',
+  },
+  {
+    name: 'Emirates & Etihad Airways',
+    type: '5-Star Gulf Full-Service',
+    baggage: '25–35 kg Economy (Saver/Flex) · 40–50 kg Business · 7 kg cabin',
+    policy: 'Flexible date changes on Flex/Flex Plus; 24h+ notice required for refunds',
+  },
+  {
+    name: 'Qatar Airways',
+    type: '5-Star Gulf Full-Service',
+    baggage: '25–35 kg Economy · 40 kg Business · 7 kg cabin',
+    policy: 'Lite/Classic/Convenience/Comfort tiers; transparent online & GDS reissue',
+  },
+  {
+    name: 'Saudia (Saudi Arabian Airlines)',
+    type: 'Umrah & KSA Flag Carrier',
+    baggage: '23 kg × 1 or 2 pieces · 5L Zamzam included for Umrah passengers',
+    policy: 'Direct Jeddah & Madinah flights; Umrah promotional fares may be non-refundable',
+  },
+  {
+    name: 'Turkish Airlines',
+    type: 'Europe, UK & North America Hub',
+    baggage: '30 kg or 2×23 kg (US/Canada/UK) · 8 kg cabin bag',
+    policy: 'EcoFly / ExtraFly / PrimeFly tiers; free Istanbul stopover options on eligible fares',
+  },
+  {
+    name: 'flydubai & flynas',
+    type: 'Regional Low-Cost Carriers',
+    baggage: '7 kg cabin on Lite; 20–30 kg checked on Value/Flex',
+    policy: 'Date changes allowed with fee + fare difference; Zamzam extra on budget KSA fares',
+  },
+];
+
 export function FlightsPage() {
   const { setActiveTab, setFlights } = useBookingWidget();
   const { currency, formatPrice } = useCurrency();
@@ -452,6 +509,75 @@ export function FlightsPage() {
               <span>Request Live Flight Quote</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
+          </div>
+        </div>
+
+        {/* Airline Policies, Comparisons & Live Fare Quote Links */}
+        <div className="space-y-5 pt-6">
+          <div className="space-y-2 max-w-3xl">
+            <div className="text-xs font-semibold text-[#8F6D25] uppercase tracking-wider">
+              Airline Policies &amp; Fare Quote System
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-semibold text-[#162636] tracking-tight">
+              Compare Airlines, Baggage Rules &amp; Check Live Fares
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Review baggage allowances, refund/reissue policies, and request a live GDS fare quote linked directly to
+              our WhatsApp &amp; enquiry system.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {AIRLINE_POLICIES.map((airline) => (
+              <div
+                key={airline.name}
+                className="p-5 rounded-2xl bg-white border border-slate-200/90 flex flex-col justify-between gap-3"
+              >
+                <div className="space-y-1.5">
+                  <div className="text-[11px] font-semibold text-[#8F6D25]">{airline.type}</div>
+                  <h3 className="text-base font-semibold text-[#162636]">{airline.name}</h3>
+                  <p className="text-xs text-slate-600 leading-relaxed">
+                    <strong className="text-[#162636]">Baggage:</strong> {airline.baggage}
+                  </p>
+                  <p className="text-xs text-slate-600 leading-relaxed">
+                    <strong className="text-[#162636]">Policy:</strong> {airline.policy}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => openWidget('flight')}
+                  className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FAF9F6] border border-slate-200 text-xs font-semibold text-[#162636] hover:border-[#B68F3E] hover:text-[#8F6D25] transition-colors cursor-pointer"
+                >
+                  <span>Check {airline.name.split(' ')[0]} Fare</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            ))}
+          </div>
+
+          {/* Best Time to Buy Tickets */}
+          <div className="p-6 rounded-2xl bg-[#FAF9F6] border border-slate-200/90 grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div>
+              <h3 className="text-sm font-semibold text-[#162636]">Best Time to Buy Tickets</h3>
+              <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                Book international flights <strong>4–8 weeks ahead</strong> and domestic Pakistan flights{' '}
+                <strong>2–3 weeks ahead</strong>. Tuesday &amp; Wednesday departures consistently offer lower class fares.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-sm font-semibold text-[#162636]">Cheapest Months from Pakistan</h3>
+              <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                <strong>February, May, September &amp; October</strong> typically have the lowest fares outside Eid,
+                Ramadan, and summer school holidays.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-sm font-semibold text-[#162636]">Full-Service vs. Low-Cost</h3>
+              <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                Always compare total ticket price <em>with</em> 20–30 kg checked baggage—full-service promo fares
+                often beat budget airlines once luggage is added.
+              </p>
+            </div>
           </div>
         </div>
 
