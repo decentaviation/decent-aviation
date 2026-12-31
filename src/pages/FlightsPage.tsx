@@ -154,11 +154,29 @@ export function FlightsPage() {
           { name: 'Flight Booking', path: '/flight-booking' },
         ]}
         serviceSchema={{
-          name: 'International & Domestic Flight Ticketing',
-          serviceType: 'Airline Flight Reservation & Multi-City Routing',
+          name: 'Cheap Flights Pakistan & International Flight Ticketing',
+          serviceType: 'Online Flight Booking, Domestic & International Airfares, Multi-City Routing',
           description:
-            'Dedicated GDS flight quoting, airline comparisons, family/group seating, and corporate ticketing across 6,074+ international and domestic airports.',
+            'Dedicated GDS flight quoting, cheap flights from Pakistan, sasta tickets, airline comparisons (PIA, Airblue, AirSial, Fly Jinnah, Emirates, Qatar Airways, Saudia), family/group seating, and corporate ticketing across 6,074+ airports.',
         }}
+        keywords={[
+          'cheap flights Pakistan',
+          'online flight booking Pakistan',
+          'sasta ticket',
+          'cheap flight tickets',
+          'best flight rate',
+          'low class fare',
+          'domestic flights Pakistan',
+          'international flights from Islamabad',
+          'Lahore to Dubai flights',
+          'Karachi to Jeddah flights',
+          'Islamabad to Riyadh flights',
+          'Pakistan to UK flights',
+          'PIA Airblue AirSial Fly Jinnah',
+          'Emirates Qatar Airways Saudia Etihad',
+          'Umrah flights Jeddah Madinah',
+          'ticket reissue and refund Pakistan',
+        ]}
         howTo={{
           name: 'How to Request and Confirm a Flight Quote with Decent Aviation',
           description: 'Step-by-step verified flight enquiry and ticketing process.',
@@ -356,6 +374,63 @@ export function FlightsPage() {
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{s.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Popular Pakistan & International Routes + Airlines */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-8">
+        <div className="space-y-2 max-w-3xl">
+          <div className="text-xs font-semibold text-[#8F6D25] uppercase tracking-wider">
+            Pakistan &amp; Global Airfare Desk
+          </div>
+          <h2 className="text-2xl sm:text-3xl font-semibold text-[#162636] tracking-tight">
+            Cheap Flights from Islamabad, Lahore, Karachi, Multan &amp; Peshawar
+          </h2>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            Compare live GDS fares for domestic flights in Pakistan and international routes to UAE, Saudi Arabia,
+            the UK, Europe, Turkey, and North America. We issue confirmed e-tickets on PIA, Airblue, AirSial,
+            Fly Jinnah, Emirates, Qatar Airways, Saudia, Etihad, Turkish Airlines, flydubai, Air Arabia, and flynas.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="p-6 rounded-2xl bg-white border border-slate-200/90 space-y-3">
+            <h3 className="text-base font-semibold text-[#162636]">Popular Gulf &amp; Umrah Routes</h3>
+            <ul className="text-xs sm:text-sm text-slate-600 space-y-1.5">
+              <li>• Islamabad to Dubai (ISB → DXB) &amp; Abu Dhabi (AUH)</li>
+              <li>• Lahore to Riyadh (LHE → RUH) &amp; Dammam (DMM)</li>
+              <li>• Karachi to Jeddah (KHI → JED) &amp; Madinah (MED)</li>
+              <li>• Peshawar, Multan &amp; Sialkot to UAE &amp; Saudi Arabia</li>
+            </ul>
+          </div>
+
+          <div className="p-6 rounded-2xl bg-white border border-slate-200/90 space-y-3">
+            <h3 className="text-base font-semibold text-[#162636]">Domestic &amp; Long-Haul Routes</h3>
+            <ul className="text-xs sm:text-sm text-slate-600 space-y-1.5">
+              <li>• Islamabad to Karachi (ISB ↔ KHI) &amp; Lahore (LHE)</li>
+              <li>• Pakistan to London Heathrow (LHR) &amp; Manchester (MAN)</li>
+              <li>• Pakistan to Toronto (YYZ), New York (JFK) &amp; Istanbul (IST)</li>
+              <li>• Multi-city, student, and family group airfare quotes</li>
+            </ul>
+          </div>
+
+          <div className="p-6 rounded-2xl bg-[#162636] text-white rounded-2xl space-y-3 flex flex-col justify-between">
+            <div className="space-y-2">
+              <h3 className="text-base font-semibold text-[#DEC17E]">PNR Check, Reissue &amp; Refunds</h3>
+              <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                Need a date change, ticket reissue, extra baggage quote, or verified flight itinerary for a visit visa?
+                Our ticketing specialists respond on WhatsApp with transparent fare rules.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => openWidget('flight')}
+              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#B68F3E] text-white text-xs font-semibold hover:bg-[#9F7A2F] transition-colors cursor-pointer"
+            >
+              <span>Request Live Flight Quote</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </button>
           </div>
         </div>
       </section>

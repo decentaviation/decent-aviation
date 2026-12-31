@@ -215,10 +215,10 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
   'flight-booking/index.html': {
     routePath: '/flight-booking',
     canonicalPath: '/flight-booking',
-    title: 'International & Domestic Flights | Decent Aviation',
+    title: 'Cheap Flights Pakistan, Online Flight Booking & Sasta Tickets | Decent Aviation',
     description:
-      'Book flight tickets, cheap tickets, sasta tickets, and low class fares at the best flight rates and best ticket prices with an expert travel agent across 6,074+ airports.',
-    h1: 'International & Domestic Flight Reservations',
+      'Book cheap flights from Pakistan, sasta tickets, domestic & international flight tickets from Islamabad, Lahore & Karachi across PIA, Airblue, AirSial, Fly Jinnah, Emirates, Qatar Airways & Saudia.',
+    h1: 'Cheap Flights Pakistan & International Flight Booking',
     eyebrow: 'Live Airline Tariff & Multi-City Desk',
     lead: 'Request verified airline quotes for one-way, return, multi-city, Business Class, First Class, family, and corporate routes across more than 6,074 airports worldwide.',
     highlights: [
