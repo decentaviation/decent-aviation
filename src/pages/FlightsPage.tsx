@@ -158,7 +158,7 @@ const AIRLINE_POLICIES = [
 ];
 
 export function FlightsPage() {
-  const { setActiveTab, setFlights } = useBookingWidget();
+  const { setActiveTab, setFlights, openWidget } = useBookingWidget();
   const { currency, formatPrice } = useCurrency();
   const { scrollToTop } = useSmoothScroll();
   const [hoveredCorridorId, setHoveredCorridorId] = useState<string | null>(null);
@@ -224,8 +224,8 @@ export function FlightsPage() {
   return (
     <div ref={pageRef}>
       <SeoHead
-        title="International & Domestic Flights | Decent Aviation"
-        description="Your trusted flight specialists for one-way, return, multi-city, business class, domestic, group, and corporate travel quotes across 6,074+ airports."
+        title="Cheap Flights Pakistan & Online Booking | Decent Aviation"
+        description="Book cheap flights from Pakistan, sasta tickets, domestic & international airfares from Islamabad, Lahore & Karachi across PIA, Emirates, Saudia & more."
         canonicalPath="/flight-booking"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -472,24 +472,109 @@ export function FlightsPage() {
           </p>
         </div>
 
+        {/* Quick Answer — AIO / Speakable */}
+        <aside
+          aria-label="Quick Answer"
+          className="bg-[#FAF9F6] border-l-4 border-[#B68F3E] border border-slate-200/90 rounded-r-2xl p-5 space-y-1.5 max-w-4xl"
+        >
+          <div className="text-xs font-bold uppercase tracking-wider text-[#8F6D25]">
+            Quick Answer: Booking Cheap Flights from Pakistan
+          </div>
+          <p data-speakable="true" className="text-sm text-[#162636] leading-relaxed">
+            To get the cheapest flight tickets from Islamabad, Lahore, Karachi, Peshawar, Multan, or Sialkot, book
+            international routes 4–8 weeks ahead (2–3 weeks for domestic) and fly mid-week in February, May, or
+            September–October. Always compare total price including 20–30 kg checked baggage and change penalties
+            before issuing a ticket.
+          </p>
+        </aside>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           <div className="p-6 rounded-2xl bg-white border border-slate-200/90 space-y-3">
-            <h3 className="text-base font-semibold text-[#162636]">Popular Gulf &amp; Umrah Routes</h3>
+            <h3 className="text-base font-semibold text-[#162636]">Popular Gulf &amp; UAE Routes</h3>
             <ul className="text-xs sm:text-sm text-slate-600 space-y-1.5">
-              <li>• Islamabad to Dubai (ISB → DXB) &amp; Abu Dhabi (AUH)</li>
-              <li>• Lahore to Riyadh (LHE → RUH) &amp; Dammam (DMM)</li>
-              <li>• Karachi to Jeddah (KHI → JED) &amp; Madinah (MED)</li>
-              <li>• Peshawar, Multan &amp; Sialkot to UAE &amp; Saudi Arabia</li>
+              <li>
+                <Link to="/flights/islamabad-to-dubai" className="hover:text-[#8F6D25] underline">
+                  Islamabad to Dubai (ISB → DXB)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/lahore-to-dubai" className="hover:text-[#8F6D25] underline">
+                  Lahore to Dubai (LHE → DXB)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/karachi-to-dubai" className="hover:text-[#8F6D25] underline">
+                  Karachi to Dubai (KHI → DXB)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/peshawar-to-dubai" className="hover:text-[#8F6D25] underline">
+                  Peshawar to Dubai (PEW → DXB)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/multan-to-dubai" className="hover:text-[#8F6D25] underline">
+                  Multan to Dubai (MUX → DXB)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/sialkot-to-dubai" className="hover:text-[#8F6D25] underline">
+                  Sialkot to Dubai (SKT → DXB)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/islamabad-to-abu-dhabi" className="hover:text-[#8F6D25] underline">
+                  Islamabad to Abu Dhabi (ISB → AUH)
+                </Link>
+              </li>
             </ul>
           </div>
 
           <div className="p-6 rounded-2xl bg-white border border-slate-200/90 space-y-3">
-            <h3 className="text-base font-semibold text-[#162636]">Domestic &amp; Long-Haul Routes</h3>
+            <h3 className="text-base font-semibold text-[#162636]">Umrah, KSA, UK &amp; Domestic Routes</h3>
             <ul className="text-xs sm:text-sm text-slate-600 space-y-1.5">
-              <li>• Islamabad to Karachi (ISB ↔ KHI) &amp; Lahore (LHE)</li>
-              <li>• Pakistan to London Heathrow (LHR) &amp; Manchester (MAN)</li>
-              <li>• Pakistan to Toronto (YYZ), New York (JFK) &amp; Istanbul (IST)</li>
-              <li>• Multi-city, student, and family group airfare quotes</li>
+              <li>
+                <Link to="/flights/islamabad-to-jeddah" className="hover:text-[#8F6D25] underline">
+                  Islamabad to Jeddah (ISB → JED)
+                </Link>{' '}
+                ·{' '}
+                <Link to="/flights/karachi-to-jeddah" className="hover:text-[#8F6D25] underline">
+                  Karachi (KHI → JED)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/lahore-to-jeddah" className="hover:text-[#8F6D25] underline">
+                  Lahore to Jeddah (LHE → JED)
+                </Link>{' '}
+                ·{' '}
+                <Link to="/flights/peshawar-to-jeddah" className="hover:text-[#8F6D25] underline">
+                  Peshawar (PEW → JED)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/islamabad-to-riyadh" className="hover:text-[#8F6D25] underline">
+                  Islamabad to Riyadh (ISB → RUH)
+                </Link>{' '}
+                ·{' '}
+                <Link to="/flights/lahore-to-riyadh" className="hover:text-[#8F6D25] underline">
+                  Lahore (LHE → RUH)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/karachi-to-riyadh" className="hover:text-[#8F6D25] underline">
+                  Karachi to Riyadh (KHI → RUH)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/islamabad-to-london" className="hover:text-[#8F6D25] underline">
+                  Islamabad to London (ISB → LHR)
+                </Link>
+              </li>
+              <li>
+                <Link to="/flights/karachi-to-islamabad" className="hover:text-[#8F6D25] underline">
+                  Karachi to Islamabad (KHI → ISB)
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -503,7 +588,7 @@ export function FlightsPage() {
             </div>
             <button
               type="button"
-              onClick={() => openWidget('flight')}
+              onClick={() => openWidget('flights')}
               className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#B68F3E] text-white text-xs font-semibold hover:bg-[#9F7A2F] transition-colors cursor-pointer"
             >
               <span>Request Live Flight Quote</span>
@@ -545,7 +630,10 @@ export function FlightsPage() {
                 </div>
                 <button
                   type="button"
-                  onClick={() => openWidget('flight')}
+                  onClick={() => {
+                    setFlights((prev) => ({ ...prev, preferredAirline: airline.name }));
+                    openWidget('flights');
+                  }}
                   className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#FAF9F6] border border-slate-200 text-xs font-semibold text-[#162636] hover:border-[#B68F3E] hover:text-[#8F6D25] transition-colors cursor-pointer"
                 >
                   <span>Check {airline.name.split(' ')[0]} Fare</span>
@@ -553,6 +641,35 @@ export function FlightsPage() {
                 </button>
               </div>
             ))}
+          </div>
+
+          {/* Semantic Airline Comparison Table (AIO / Snippet Friendly) */}
+          <div className="overflow-x-auto bg-white border border-slate-200/90 rounded-2xl">
+            <table className="w-full text-left border-collapse">
+              <caption className="px-5 py-3.5 text-left text-sm font-semibold text-[#162636] border-b border-slate-200 bg-[#FAF9F6]">
+                Quick Comparison: Major Airlines Operating from Pakistan
+              </caption>
+              <thead>
+                <tr className="border-b border-slate-200 text-xs font-semibold text-[#162636] bg-[#FAF9F6]/60">
+                  <th scope="col" className="px-5 py-3">Airline</th>
+                  <th scope="col" className="px-5 py-3">Service Type</th>
+                  <th scope="col" className="px-5 py-3">Baggage Summary</th>
+                  <th scope="col" className="px-5 py-3">Change &amp; Refund Policy</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-xs sm:text-sm text-slate-700">
+                {AIRLINE_POLICIES.map((airline) => (
+                  <tr key={`row-${airline.name}`} className="hover:bg-[#FAF9F6]/50">
+                    <td className="px-5 py-3 font-semibold text-[#162636] whitespace-nowrap">
+                      {airline.name}
+                    </td>
+                    <td className="px-5 py-3 whitespace-nowrap text-slate-600">{airline.type}</td>
+                    <td className="px-5 py-3">{airline.baggage}</td>
+                    <td className="px-5 py-3 text-slate-600">{airline.policy}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
 
           {/* Best Time to Buy Tickets */}

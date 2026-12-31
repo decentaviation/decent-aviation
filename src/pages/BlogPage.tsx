@@ -112,6 +112,24 @@ export function BlogPage() {
           </div>
         </header>
 
+        {/* Quick Answer — Key Takeaway (AIO / Speakable) */}
+        <aside
+          aria-label="Quick Answer"
+          className="bg-[#FAF9F6] border-l-4 border-[#B68F3E] border border-slate-200/90 rounded-r-2xl p-5 space-y-1.5"
+        >
+          <div className="text-xs font-bold uppercase tracking-wider text-[#8F6D25]">
+            Quick Answer — Key Takeaway
+          </div>
+          <p data-speakable="true" className="text-sm sm:text-base text-[#162636] leading-relaxed font-medium">
+            {post.metaDescription}
+          </p>
+          {post.sections[0]?.body && (
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              {post.sections[0].body}
+            </p>
+          )}
+        </aside>
+
         {/* Table of Contents */}
         {post.tableOfContents.length > 0 && (
           <nav aria-label="Table of Contents" className="bg-white border border-slate-200/90 rounded-2xl p-5">

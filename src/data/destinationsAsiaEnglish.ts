@@ -361,7 +361,7 @@ export const ASIAN_AND_ENGLISH_DESTINATIONS: DestinationData[] = [
       { question: 'Does every nationality get Nepal Visa on Arrival?', answer: 'No. While most nationalities qualify for Visa on Arrival, citizens of certain countries must apply at a Nepalese Embassy before travelling.' },
     ],
     seo: {
-      title: 'Nepal Visa Guide, Kathmandu Flights & Hotels | Decent Aviation',
+      title: 'Nepal Visa Guide, Kathmandu Flights | Decent Aviation',
       description: 'Plan your Nepal journey with Kathmandu (KTM) flight quotes, tourist visa documentation guidance, and Pokhara or Kathmandu hotel reservations today.',
       keywords: ['Nepal visa', 'Kathmandu flights', 'Pokhara hotels', 'Nepal travel agency'],
     },

@@ -13,6 +13,7 @@ import { UniversalBookingWidget } from './features/booking/UniversalBookingWidge
 export type PageKey =
   | 'home'
   | 'flights'
+  | 'flight-route'
   | 'visa-services'
   | 'umrah-packages'
   | 'hotel-booking'
@@ -39,6 +40,9 @@ const LazyHomePage = lazy(() =>
 );
 const LazyFlightsPage = lazy(() =>
   import('./pages/FlightsPage.tsx').then((m) => ({ default: m.FlightsPage }))
+);
+const LazyFlightRoutePage = lazy(() =>
+  import('./pages/FlightRoutePage.tsx').then((m) => ({ default: m.FlightRoutePage }))
 );
 const LazyVisaServicesPage = lazy(() =>
   import('./pages/VisaServicesPage.tsx').then((m) => ({ default: m.VisaServicesPage }))
@@ -121,6 +125,10 @@ function AppShell({ eagerPage }: AppProps) {
             <Route path="/" element={pick('home', <LazyHomePage />)} />
             <Route path="/index.html" element={pick('home', <LazyHomePage />)} />
             <Route path="/flights" element={pick('flights', <LazyFlightsPage />)} />
+            <Route
+              path="/flights/:routeSlug"
+              element={pick('flight-route', <LazyFlightRoutePage />)}
+            />
             <Route path="/flight-booking" element={pick('flights', <LazyFlightsPage />)} />
             <Route
               path="/visa-services"

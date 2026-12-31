@@ -470,7 +470,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'how-to-find-cheap-flight-tickets-and-best-fares',
     title: 'How to Find Cheap Flight Tickets, Sasta Tickets & the Best Flight Rates in 2026',
-    seoTitle: 'Cheap Flight Tickets & Best Flight Rates (2026) | Decent Aviation',
+    seoTitle: 'Cheap Flight Tickets & Best Rates (2026) | Decent Aviation',
     metaDescription: 'Learn how an expert travel agent secures cheap fares, low class fares, sasta tickets, and the best ticket prices across 6,074+ international airports.',
     category: 'Flight Booking Tips',
     author: 'Decent Aviation Airfare Desk',
@@ -558,7 +558,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'airline-ticket-refund-rules-pakistan',
     title: 'Airline Ticket Refund Rules in Pakistan: Cash Refund, Credit & Penalties Explained',
-    seoTitle: 'Airline Ticket Refund Rules Pakistan (2026 Guide) | Decent Aviation',
+    seoTitle: 'Airline Ticket Refund Rules Pakistan | Decent Aviation',
     metaDescription: 'Understand airline ticket refund rules in Pakistan, refundable vs non-refundable fares, cancellation penalties, and how to claim your refund fast.',
     category: 'Flight Booking Tips',
     author: 'Decent Aviation Airfare Desk',
@@ -646,7 +646,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'cheapest-month-to-fly-from-pakistan',
     title: 'Cheapest Months to Fly from Pakistan: 2026–2027 Seasonal Airfare Guide',
-    seoTitle: 'Cheapest Months to Fly from Pakistan (2026–2027) | Decent Aviation',
+    seoTitle: 'Cheapest Months to Fly from Pakistan | Decent Aviation',
     metaDescription: 'Discover the cheapest months to book international and domestic flights from Islamabad, Lahore, and Karachi to get the best ticket prices.',
     category: 'Flight Booking Tips',
     author: 'Decent Aviation Airfare Desk',
@@ -688,7 +688,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'pakistan-to-uk-flights-pia-british-airways-gulf-carriers',
     title: 'Pakistan to UK Flights: Direct vs. Gulf Carriers (London, Manchester & Birmingham)',
-    seoTitle: 'Pakistan to UK Flights: Direct vs Gulf Carriers | Decent Aviation',
+    seoTitle: 'Pakistan to UK Flights: Best Airlines | Decent Aviation',
     metaDescription: 'Compare Pakistan to UK flights from Islamabad, Lahore, and Karachi to London Heathrow and Manchester across direct and Gulf airlines.',
     category: 'Travel Guides',
     author: 'Decent Aviation Airfare Desk',
@@ -730,7 +730,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'umrah-flights-jeddah-or-madinah',
     title: 'Umrah Flights: Should You Land in Jeddah or Madinah? (Zamzam & Baggage Guide)',
-    seoTitle: 'Umrah Flights: Jeddah vs Madinah Airport Guide | Decent Aviation',
+    seoTitle: 'Umrah Flights: Jeddah vs Madinah Guide | Decent Aviation',
     metaDescription: 'Compare landing in Jeddah vs Madinah for Umrah from Pakistan, including Zamzam water rules, Haramain train access, and baggage allowances.',
     category: 'Umrah Guides',
     author: 'Decent Aviation Umrah Desk',
@@ -772,7 +772,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'low-cost-airlines-from-pakistan-compared',
     title: 'Low-Cost Airlines from Pakistan Compared: Fly Jinnah, Air Arabia, flydubai & flynas',
-    seoTitle: 'Low-Cost Airlines from Pakistan Compared (2026) | Decent Aviation',
+    seoTitle: 'Low-Cost Airlines from Pakistan (2026) | Decent Aviation',
     metaDescription: 'Compare budget airlines flying from Pakistan—Fly Jinnah, Air Arabia, flydubai, and flynas—covering baggage fees, meals, and cheap ticket rules.',
     category: 'Flight Booking Tips',
     author: 'Decent Aviation Airfare Desk',
@@ -814,7 +814,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'fare-families-explained-basic-saver-flex',
     title: 'Airline Fare Families Explained: Basic, Saver, Value & Flex Tickets',
-    seoTitle: 'Airline Fare Families Explained: Basic vs Saver vs Flex | Decent Aviation',
+    seoTitle: 'Airline Fare Families: Basic vs Flex | Decent Aviation',
     metaDescription: 'Learn the difference between Basic, Saver, Value, and Flex airline tickets so you never get surprised by baggage or date-change fees.',
     category: 'Flight Booking Tips',
     author: 'Decent Aviation Airfare Desk',
@@ -898,7 +898,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'airline-baggage-allowance-rules-guide',
     title: 'Airline Baggage Allowance Rules: Checked Bags, Hand Carry & Extra Luggage',
-    seoTitle: 'Airline Baggage Allowance Rules Guide (2026) | Decent Aviation',
+    seoTitle: 'Airline Baggage Allowance Rules (2026) | Decent Aviation',
     metaDescription: 'Understand weight vs piece concept baggage rules, hand-carry limits, power bank restrictions, and how to save on extra luggage fees.',
     category: 'Travel Requirements',
     author: 'Decent Aviation Airfare Desk',
@@ -939,7 +939,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     slug: 'visit-visa-travel-return-ticket-hotel-booking',
     title: 'Visit Visa Travel: Confirmed Return Ticket & Hotel Booking Rules Explained',
-    seoTitle: 'Visit Visa Return Ticket & Hotel Booking Rules | Decent Aviation',
+    seoTitle: 'Visit Visa Return Ticket & Hotel Rules | Decent Aviation',
     metaDescription: 'Learn why embassies and airport immigration require a verifiable return ticket and hotel booking for visit visas, and how to avoid costly mistakes.',
     category: 'Visa Updates',
     author: 'Decent Aviation Visa Research Desk',

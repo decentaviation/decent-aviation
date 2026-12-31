@@ -214,6 +214,7 @@ export function SeoHead({
         name: siteSettings.companyName || 'Decent Aviation',
         url: origin,
         image: `${origin}/og-cover.jpg`,
+        logo: `${origin}/icon-192.png`,
         description:
           'International aviation and travel advisory specializing in global flight bookings, visa consultancy across 45+ destinations, Umrah packages, and hotel reservations.',
         telephone: siteSettings.phone,
@@ -237,9 +238,11 @@ export function SeoHead({
         sameAs: [
           siteSettings.facebookUrl || 'https://www.facebook.com/DecentAviation',
           siteSettings.instagramUrl || 'https://www.instagram.com/decent_aviation/',
+          'https://www.google.com/search?sca_esv=181bd26031b750bc&sxsrf=AKL5yDjPiR7nlSDwfuCYOa4MBFLKBqEVeg%3A1796896592491&q=Decent%20Aviation&stick=H4sIAAAAAAAAAONgU1IxqDC2SElLSjMwt0hMSTYyTDa1MqhINEyxTLM0tDBLSU0yTDFdxMrvkpqcmlei4FiWmViSmZ8HAMdmwaw6AAAA&mat=CQWmwyqMN0h4&ved=2ahUKEwi3pd-4yciYAxUOzwIHHQNOFfoQrMcEegQIHxAC',
         ],
         openingHours: 'Mo-Sa 09:00-20:00',
-        areaServed: 'Worldwide',
+        priceRange: '$$',
+        areaServed: ['Islamabad', 'Rawalpindi', 'Pakistan', 'Worldwide'],
         knowsAbout: [
           'International Flight Bookings',
           'Multi-City & Open-Jaw Airfare',
@@ -401,7 +404,8 @@ export function SeoHead({
         : articleSchema.author;
       schemas.push({
         '@context': 'https://schema.org',
-        '@type': 'Article',
+        '@type': 'BlogPosting',
+        inLanguage: 'en',
         headline: articleSchema.headline,
         description: articleSchema.description || description,
         image: resolvedOgImage,

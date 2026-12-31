@@ -1,5 +1,7 @@
 import type { BlogPost, DestinationData } from '../../types/travel.ts';
+import type { FlightRouteData } from '../../data/flightRoutes.ts';
 import { ALL_DESTINATIONS } from '../../data/destinations.ts';
+import { FLIGHT_ROUTES } from '../../data/flightRoutes.ts';
 import { DEFAULT_SITE_SETTINGS, INITIAL_BLOG_POSTS } from '../../data/seedData.ts';
 
 export const DEFAULT_CANONICAL_ORIGIN = 'https://decentaviation.com';
@@ -50,6 +52,9 @@ export interface StaticPageSeoInput {
   h1: string;
   eyebrow: string;
   lead: string;
+  quickAnswer?: string;
+  sections?: { heading: string; body: string }[];
+  comparisonTable?: { caption: string; headers: string[]; rows: string[][] };
   highlights: string[];
   ogImage?: string;
   ogType?: 'website' | 'article';
@@ -102,7 +107,7 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
     canonicalPath: '/',
     title: 'Decent Aviation — Flights, Visa Guides, Umrah & Hotels',
     description:
-      'Book cheap flight tickets, sasta tickets, and low class fares at the best flight rates and best ticket prices across 6,074+ airports with an expert travel agent, plus visa consultancy and Umrah packages.',
+      'Book cheap flight tickets, sasta tickets, and low class fares across 6,074+ airports with an expert travel agent, plus visa consultancy and Umrah packages.',
     h1: 'Book Cheap Flights, Visas & Umrah Packages',
     eyebrow: 'Trusted Flight, Visa & Umrah Agency — Islamabad',
     lead: 'Decent Aviation coordinates worldwide flight bookings, structured visa documentation checklists across 45 destinations, Makkah & Madinah Umrah journeys, and verified international hotel reservations.',
@@ -171,10 +176,10 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
   'flights/index.html': {
     routePath: '/flights',
     canonicalPath: '/flight-booking',
-    title: 'International & Domestic Flights | Decent Aviation',
+    title: 'Cheap Flights Pakistan & Online Booking | Decent Aviation',
     description:
-      'Book flight tickets, cheap tickets, sasta tickets, and low class fares at the best flight rates and best ticket prices with an expert travel agent across 6,074+ airports.',
-    h1: 'International & Domestic Flight Reservations',
+      'Book cheap flights from Pakistan, sasta tickets, domestic & international airfares from Islamabad, Lahore & Karachi across PIA, Emirates, Saudia & more.',
+    h1: 'Cheap Flights Pakistan & International Flight Booking',
     eyebrow: 'Live Airline Tariff & Multi-City Desk',
     lead: 'Compare Economy, Premium Economy, Business Class, First Class, and multi-city open-jaw flight itineraries across 6,074+ global airports with dedicated ticketing specialists.',
     highlights: [
@@ -215,9 +220,9 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
   'flight-booking/index.html': {
     routePath: '/flight-booking',
     canonicalPath: '/flight-booking',
-    title: 'Cheap Flights Pakistan, Online Flight Booking & Sasta Tickets | Decent Aviation',
+    title: 'Cheap Flights Pakistan & Online Booking | Decent Aviation',
     description:
-      'Book cheap flights from Pakistan, sasta tickets, domestic & international flight tickets from Islamabad, Lahore & Karachi across PIA, Airblue, AirSial, Fly Jinnah, Emirates, Qatar Airways & Saudia.',
+      'Book cheap flights from Pakistan, sasta tickets, domestic & international airfares from Islamabad, Lahore & Karachi across PIA, Emirates, Saudia & more.',
     h1: 'Cheap Flights Pakistan & International Flight Booking',
     eyebrow: 'Live Airline Tariff & Multi-City Desk',
     lead: 'Request verified airline quotes for one-way, return, multi-city, Business Class, First Class, family, and corporate routes across more than 6,074 airports worldwide.',
@@ -657,6 +662,8 @@ export function buildBlogStaticSeo(post: BlogPost): StaticPageSeoInput {
     h1: post.title,
     eyebrow: `${post.category} · Updated ${post.updatedAt}`,
     lead: post.sections[0]?.body || post.metaDescription,
+    quickAnswer: post.metaDescription,
+    sections: post.sections,
     highlights: post.sections.slice(0, 3).map((s) => `${s.heading}: ${s.body}`),
     ogImage: '/og-cover.jpg',
     ogType: 'article',
@@ -674,6 +681,57 @@ export function buildBlogStaticSeo(post: BlogPost): StaticPageSeoInput {
       dateModified: post.updatedAt,
     },
     faqs: post.faqs,
+  };
+}
+
+export function buildFlightRouteStaticSeo(route: FlightRouteData): StaticPageSeoInput {
+  const desc = clampSeoDescription(
+    route.metaDescription,
+    `Compare ${route.originCity} (${route.originCode}) to ${route.destCity} (${route.destCode}) airlines, baggage rules, and live quotes with Decent Aviation.`
+  );
+  return {
+    routePath: `/flights/${route.slug}`,
+    canonicalPath: `/flights/${route.slug}`,
+    title: route.seoTitle,
+    description: desc,
+    h1: `${route.originCity} to ${route.destCity} Flights (${route.originCode} → ${route.destCode})`,
+    eyebrow: `${route.originAirport} → ${route.destAirport}`,
+    lead: route.quickAnswer,
+    quickAnswer: route.quickAnswer,
+    highlights: [
+      `Flight duration: ${route.flightDuration} (${route.distanceKm.toLocaleString()} km)`,
+      `Cheapest months to fly: ${route.cheapestMonths}`,
+      `Peak season: ${route.peakMonths}`,
+      `Airlines: ${route.airlines.map((a) => `${a.name} (${a.type})`).join(', ')}`,
+    ],
+    comparisonTable: {
+      caption: `Airlines flying from ${route.originCity} (${route.originCode}) to ${route.destCity} (${route.destCode})`,
+      headers: ['Airline', 'Routing', 'Duration', 'Baggage Allowance', 'Notes'],
+      rows: route.airlines.map((a) => [a.name, a.type, a.duration, a.baggage, a.note]),
+    },
+    sections: [
+      { heading: 'Baggage & Fare Tips', body: route.baggageSummary },
+      { heading: 'Airport & Check-In Tips', body: route.airportTips },
+      { heading: 'Visa & Entry Checklist', body: route.visaAndEntryNote },
+      ...(route.zamzamNote
+        ? [{ heading: 'Zamzam Water & Umrah Allowance', body: route.zamzamNote }]
+        : []),
+    ],
+    ogImage: '/og-cover.jpg',
+    ogType: 'website',
+    dateModified: '2026-12-31',
+    breadcrumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Flights', path: '/flight-booking' },
+      { name: `${route.originCity} to ${route.destCity}`, path: `/flights/${route.slug}` },
+    ],
+    serviceSchema: {
+      name: `${route.originCity} to ${route.destCity} Flight Booking`,
+      serviceType: 'International & Domestic Airline Ticketing',
+      description: desc,
+      offers: route.airlines.map((a) => `${a.name} (${a.type})`),
+    },
+    faqs: route.faqs,
   };
 }
 
@@ -734,6 +792,18 @@ export function buildJsonLdSchemas(
       openingHours: 'Mo-Sa 09:00-20:00',
       priceRange: '$$',
       areaServed: ['Islamabad', 'Rawalpindi', 'Pakistan', 'Worldwide'],
+      knowsAbout: [
+        'Cheap Flights Pakistan',
+        'GDS Flight Ticketing',
+        'International Flight Bookings',
+        'Multi-City & Open-Jaw Airfare',
+        'Global Visa Consultancy',
+        'Visa Consultancy',
+        'Schengen Visa Documentation',
+        'Umrah Packages',
+        'Umrah Pilgrimage Packages',
+        'International Hotel Reservations',
+      ],
       contactPoint: {
         '@type': 'ContactPoint',
         telephone: DEFAULT_SITE_SETTINGS.phone,
@@ -750,6 +820,10 @@ export function buildJsonLdSchemas(
       url: canonicalUrl,
       ...(seo.dateModified ? { dateModified: seo.dateModified } : {}),
       isPartOf: { '@id': `${origin}/#website` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['[data-speakable="true"]', 'h1'],
+      },
     },
   ];
 
@@ -792,6 +866,21 @@ export function buildJsonLdSchemas(
       provider: { '@id': orgId },
       areaServed: 'Worldwide',
       url: canonicalUrl,
+      ...(seo.serviceSchema.offers && seo.serviceSchema.offers.length > 0
+        ? {
+            hasOfferCatalog: {
+              '@type': 'OfferCatalog',
+              name: `${seo.serviceSchema.name} Options`,
+              itemListElement: seo.serviceSchema.offers.map((offerName) => ({
+                '@type': 'Offer',
+                itemOffered: {
+                  '@type': 'Service',
+                  name: offerName,
+                },
+              })),
+            },
+          }
+        : {}),
     });
   }
 
@@ -824,6 +913,7 @@ export function buildJsonLdSchemas(
     schemas.push({
       '@context': 'https://schema.org',
       '@type': 'BlogPosting',
+      inLanguage: 'en',
       headline: seo.articleSchema.headline,
       description: seo.articleSchema.description,
       image: ogImg,
@@ -878,10 +968,41 @@ export function buildSemanticRootFallbackHtml(seo: StaticPageSeoInput): string {
     (item) => `<a href="${escapeHtml(item.href)}">${escapeHtml(item.label)}</a>`
   ).join(' · ');
 
+  const quickAnswerHtml = seo.quickAnswer
+    ? `<p data-speakable="true">${escapeHtml(seo.quickAnswer)}</p>`
+    : '';
+
   const highlightsHtml =
     seo.highlights.length > 0
       ? `<ul>${seo.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}</ul>`
       : '';
+
+  const tableHtml = seo.comparisonTable
+    ? `<table><caption>${escapeHtml(seo.comparisonTable.caption)}</caption><thead><tr>${seo.comparisonTable.headers
+        .map((h) => `<th>${escapeHtml(h)}</th>`)
+        .join('')}</tr></thead><tbody>${seo.comparisonTable.rows
+        .map((row) => `<tr>${row.map((cell) => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`)
+        .join('')}</tbody></table>`
+    : '';
+
+  const sectionsHtml =
+    seo.sections && seo.sections.length > 0
+      ? seo.sections
+          .map((s) => `<section><h2>${escapeHtml(s.heading)}</h2><p>${escapeHtml(s.body)}</p></section>`)
+          .join('')
+      : '';
+
+  const faqsHtml =
+    seo.faqs && seo.faqs.length > 0
+      ? `<section aria-label="Frequently Asked Questions"><h2>Frequently Asked Questions</h2><dl>${seo.faqs
+          .map((f) => `<dt>${escapeHtml(f.question)}</dt><dd>${escapeHtml(f.answer)}</dd>`)
+          .join('')}</dl></section>`
+      : '';
+
+  const allFlightRouteLinks = FLIGHT_ROUTES.map(
+    (r) =>
+      `<a href="/flights/${escapeHtml(r.slug)}">${escapeHtml(`${r.originCity} to ${r.destCity} (${r.originCode}–${r.destCode})`)}</a>`
+  ).join(' · ');
 
   const allDestinationLinks = ALL_DESTINATIONS.map(
     (d) => `<a href="${escapeHtml(d.urlPath)}">${escapeHtml(d.name)}</a>`
@@ -899,8 +1020,16 @@ export function buildSemanticRootFallbackHtml(seo: StaticPageSeoInput): string {
       <main id="main-content">
         <p>${escapeHtml(seo.eyebrow)}</p>
         <h1>${escapeHtml(seo.h1)}</h1>
+        ${quickAnswerHtml}
         <p>${escapeHtml(seo.lead)}</p>
         ${highlightsHtml}
+        ${tableHtml}
+        ${sectionsHtml}
+        ${faqsHtml}
+        <section aria-label="Popular Pakistan Flight Routes">
+          <h2>Popular Pakistan Flight Routes</h2>
+          <p>${allFlightRouteLinks}</p>
+        </section>
         <section aria-label="All Country Visa and Travel Guides">
           <h2>All ${ALL_DESTINATIONS.length} Country Visa &amp; Travel Guides</h2>
           <p>${allDestinationLinks}</p>
@@ -1020,6 +1149,13 @@ export function buildSitemapXml(canonicalOrigin: string): string {
     { path: '/cookie-policy', priority: '0.4', lastmod: '2026-12-08', changefreq: 'yearly' },
   ];
 
+  const flightRouteEntries = FLIGHT_ROUTES.map((r) => ({
+    path: `/flights/${r.slug}`,
+    priority: '0.85',
+    lastmod: '2026-12-31',
+    changefreq: 'weekly',
+  }));
+
   const destEntries = ALL_DESTINATIONS.map((d) => ({
     path: d.urlPath,
     priority: '0.8',
@@ -1034,7 +1170,7 @@ export function buildSitemapXml(canonicalOrigin: string): string {
     changefreq: 'monthly',
   }));
 
-  const urls = [...staticEntries, ...destEntries, ...blogEntries]
+  const urls = [...staticEntries, ...flightRouteEntries, ...destEntries, ...blogEntries]
     .map(
       (entry) =>
         `  <url>\n    <loc>${escapeHtml(`${origin}${entry.path}`)}</loc>\n    <lastmod>${escapeHtml(entry.lastmod)}</lastmod>\n    <changefreq>${entry.changefreq}</changefreq>\n    <priority>${entry.priority}</priority>\n  </url>`
@@ -1096,6 +1232,11 @@ export function buildLlmsTxt(canonicalOrigin: string): string {
     `- [Contact Us](${origin}/contact): Direct WhatsApp, email, and travel enquiry desk`,
   ].join('\n');
 
+  const flightRouteLines = FLIGHT_ROUTES.map(
+    (r) =>
+      `- [${r.originCity} to ${r.destCity} Flights (${r.originCode}–${r.destCode})](${origin}/flights/${r.slug}): ${r.flightDuration} · Cheapest: ${r.cheapestMonths}`
+  ).join('\n');
+
   const destLines = ALL_DESTINATIONS.map(
     (d) => `- [${d.name}](${origin}${d.urlPath}): ${d.tagline} (Updated ${d.visaInfo.lastUpdated})`
   ).join('\n');
@@ -1118,6 +1259,9 @@ export function buildLlmsTxt(canonicalOrigin: string): string {
 ## Core Pages
 ${coreLines}
 
+## Popular Pakistan Flight Routes
+${flightRouteLines}
+
 ## Destination Guides
 ${destLines}
 
@@ -1137,12 +1281,22 @@ export function buildLlmsFullTxt(canonicalOrigin: string): string {
 - Required Documents: ${d.requiredDocuments.slice(0, 5).join('; ')}`
   ).join('\n\n');
 
+  const routeDetails = FLIGHT_ROUTES.map(
+    (r) => `### ${r.originCity} to ${r.destCity} (${origin}/flights/${r.slug})
+- Duration: ${r.flightDuration} | Distance: ${r.distanceKm} km | Cheapest Months: ${r.cheapestMonths}
+- Summary: ${r.quickAnswer}
+- Airlines: ${r.airlines.map((a) => `${a.name} (${a.type}, ${a.baggage})`).join('; ')}`
+  ).join('\n\n');
+
   const blogLines = INITIAL_BLOG_POSTS.map(
     (p) =>
       `- [${p.title}](${origin}/blog/${p.slug}) (${p.category}, updated ${p.updatedAt}): ${p.metaDescription}`
   ).join('\n');
 
   return `${buildLlmsTxt(origin)}
+## Detailed Pakistan Flight Routes
+${routeDetails}
+
 ## Detailed Country Summaries
 ${destDetails}
 

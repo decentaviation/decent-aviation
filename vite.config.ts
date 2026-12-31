@@ -5,11 +5,13 @@ import path from 'path';
 import type { IncomingMessage, ServerResponse } from 'http';
 import { defineConfig, type IndexHtmlTransformContext } from 'vite';
 import { ALL_DESTINATIONS } from './src/data/destinations.ts';
+import { FLIGHT_ROUTES } from './src/data/flightRoutes.ts';
 import { INITIAL_BLOG_POSTS } from './src/data/seedData.ts';
 import {
   STATIC_PAGE_SEO_BY_TEMPLATE,
   buildBlogStaticSeo,
   buildDestinationStaticSeo,
+  buildFlightRouteStaticSeo,
   buildLlmsFullTxt,
   buildLlmsTxt,
   buildRobotsTxt,
@@ -22,6 +24,7 @@ import {
 const MPA_HTML_INPUTS: Record<string, string> = {
   home: path.resolve(__dirname, 'index.html'),
   flights: path.resolve(__dirname, 'flights/index.html'),
+  'flight-route': path.resolve(__dirname, 'flights/route.html'),
   'flight-booking': path.resolve(__dirname, 'flight-booking/index.html'),
   'visa-services': path.resolve(__dirname, 'visa-services/index.html'),
   'umrah-packages': path.resolve(__dirname, 'umrah-packages/index.html'),
@@ -57,6 +60,7 @@ const EXACT_ROUTE_REWRITES: Record<string, string> = {
 };
 
 const DESTINATION_BY_SLUG = new Map(ALL_DESTINATIONS.map((d) => [d.slug, d]));
+const FLIGHT_ROUTE_BY_SLUG = new Map(FLIGHT_ROUTES.map((r) => [r.slug, r]));
 const BLOG_BY_SLUG = new Map(INITIAL_BLOG_POSTS.map((p) => [p.slug, p]));
 
 function getDestinationOgImage(slug: string): string {
@@ -101,6 +105,17 @@ function rewriteMpaRequest(req: IncomingMessage, res: ServerResponse): void {
   const normalized = rawPath.length > 1 ? rawPath.replace(/\/+$/, '') : rawPath;
   if (EXACT_ROUTE_REWRITES[normalized]) {
     req.url = `${EXACT_ROUTE_REWRITES[normalized]}${query}`;
+    return;
+  }
+
+  if (normalized.startsWith('/flights/')) {
+    const slug = normalized.slice('/flights/'.length);
+    if (FLIGHT_ROUTE_BY_SLUG.has(slug)) {
+      req.url = `/flights/route.html${query}`;
+      return;
+    }
+    res.statusCode = 404;
+    req.url = `/404.html${query}`;
     return;
   }
 
@@ -178,6 +193,17 @@ export default defineConfig(() => {
         name: 'seo-static-html-injector',
         transformIndexHtml(html: string, ctx: IndexHtmlTransformContext) {
           const origPath = (ctx.originalUrl || '').split('?')[0].replace(/\/+$/, '') || '/';
+          if (origPath.startsWith('/flights/')) {
+            const slug = origPath.slice('/flights/'.length);
+            const route = FLIGHT_ROUTE_BY_SLUG.get(slug);
+            if (route) {
+              return injectStaticSeoIntoHtml(
+                html,
+                buildFlightRouteStaticSeo(route),
+                canonicalOrigin
+              );
+            }
+          }
           if (origPath.startsWith('/destinations/')) {
             const slug = origPath.slice('/destinations/'.length);
             const dest = DESTINATION_BY_SLUG.get(slug);
@@ -217,6 +243,18 @@ export default defineConfig(() => {
               fs.mkdirSync(outDir, { recursive: true });
               const seo = buildDestinationStaticSeo(dest, getDestinationOgImage(dest.slug));
               const html = injectStaticSeoIntoHtml(destTemplate, seo, canonicalOrigin);
+              fs.writeFileSync(path.resolve(outDir, 'index.html'), html, 'utf8');
+            }
+          }
+
+          const flightRouteTemplatePath = path.resolve(distDir, 'flights/route.html');
+          if (fs.existsSync(flightRouteTemplatePath)) {
+            const flightRouteTemplate = fs.readFileSync(flightRouteTemplatePath, 'utf8');
+            for (const route of FLIGHT_ROUTES) {
+              const outDir = path.resolve(distDir, 'flights', route.slug);
+              fs.mkdirSync(outDir, { recursive: true });
+              const seo = buildFlightRouteStaticSeo(route);
+              const html = injectStaticSeoIntoHtml(flightRouteTemplate, seo, canonicalOrigin);
               fs.writeFileSync(path.resolve(outDir, 'index.html'), html, 'utf8');
             }
           }
@@ -273,6 +311,7 @@ export default defineConfig(() => {
               const pageChunkMap: Record<string, string> = {
                 HomePage: 'page-home',
                 FlightsPage: 'page-flights',
+                FlightRoutePage: 'page-flight-route',
                 VisaServicesPage: 'page-visa-services',
                 UmrahPackagesPage: 'page-umrah-packages',
                 HotelBookingPage: 'page-hotel-booking',

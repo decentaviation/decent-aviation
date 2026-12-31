@@ -38,7 +38,7 @@ const DARK_HERO_ROUTES = new Set([
 
 export function hasDarkHeroRoute(pathname: string): boolean {
   const normalized = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
-  return DARK_HERO_ROUTES.has(normalized);
+  return DARK_HERO_ROUTES.has(normalized) || normalized.startsWith('/flights/');
 }
 
 const SERVICE_MENU_ITEMS = [
