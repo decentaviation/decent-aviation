@@ -104,6 +104,46 @@ export function AboutPage() {
           </div>
         </BlurFade>
 
+        <section className="bg-white border border-slate-200/90 rounded-2xl p-6 sm:p-8 space-y-6">
+          <div className="space-y-1.5">
+            <h2 className="text-xl sm:text-2xl font-semibold text-[#162636]">
+              Specialist Desks &amp; Operational Credentials
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 max-w-3xl leading-relaxed">
+              Every enquiry is routed to a dedicated functional desk that verifies quotes, fare rules, and
+              documentation against primary carrier and embassy sources before issuance.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {[
+              {
+                desk: 'International Airfare & GDS Desk',
+                standard: 'Verified against live GDS inventory, carrier fare-rule tariffs, and baggage/transit policies.',
+              },
+              {
+                desk: 'Visa Documentation Research Desk',
+                standard: 'Cross-referenced with official embassy portals, VFS/biometric checklists, and current entry advisories.',
+              },
+              {
+                desk: 'Makkah & Madinah Umrah Desk',
+                standard: 'Audited for Saudi Ministry of Hajj & Umrah compliance, verified Haram proximity, and ground transport.',
+              },
+              {
+                desk: 'Corporate & Hotel Desk',
+                standard: 'Matched to confirmed property contracts, flexible cancellation terms, and itemized corporate invoicing.',
+              },
+            ].map((item) => (
+              <div
+                key={item.desk}
+                className="rounded-xl bg-[#FAF9F6] border border-slate-200/80 p-4 space-y-1.5"
+              >
+                <h3 className="text-sm font-semibold text-[#162636]">{item.desk}</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">{item.standard}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <div className="relative overflow-hidden bg-[#162636] text-white rounded-2xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <BackgroundBeams className="opacity-45" />
           <BorderBeam />

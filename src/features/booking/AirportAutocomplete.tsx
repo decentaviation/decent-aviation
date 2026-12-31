@@ -1,11 +1,22 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Check, Plane, X } from 'lucide-react';
-import {
-  getLoadedAirportCount,
-  isFullAirportCatalogLoaded,
-  loadFullAirportCatalog,
-  searchAirports,
-} from '../../data/airports.ts';
+type AirportsModule = typeof import('../../data/airports.ts');
+
+let airportsModulePromise: Promise<AirportsModule> | null = null;
+let cachedAirportsModule: AirportsModule | null = null;
+
+function loadAirportsModule(): Promise<AirportsModule> {
+  if (cachedAirportsModule) {
+    return Promise.resolve(cachedAirportsModule);
+  }
+  if (!airportsModulePromise) {
+    airportsModulePromise = import('../../data/airports.ts').then((mod) => {
+      cachedAirportsModule = mod;
+      return mod;
+    });
+  }
+  return airportsModulePromise;
+}
 import {
   computeDropdownPlacement,
   type DropdownAlign,
@@ -63,16 +74,21 @@ export const AirportAutocomplete = React.memo(function AirportAutocomplete({
   const [scope, setScope] = useState<AirportScope>('all');
   const [activeIndex, setActiveIndex] = useState(0);
   const [catalogVersion, setCatalogVersion] = useState(() =>
-    isFullAirportCatalogLoaded() ? 1 : 0
+    cachedAirportsModule?.isFullAirportCatalogLoaded() ? 1 : 0
   );
 
   const listboxId = `${id}-listbox`;
 
   useEffect(() => {
-    if (!open || isFullAirportCatalogLoaded()) return;
+    if (!open) return;
+    if (cachedAirportsModule?.isFullAirportCatalogLoaded()) return;
     let active = true;
-    void loadFullAirportCatalog().then(() => {
+    void loadAirportsModule().then(async (mod) => {
       if (active) setCatalogVersion((v) => v + 1);
+      if (!mod.isFullAirportCatalogLoaded()) {
+        await mod.loadFullAirportCatalog();
+        if (active) setCatalogVersion((v) => v + 1);
+      }
     });
     return () => {
       active = false;
@@ -114,14 +130,14 @@ export const AirportAutocomplete = React.memo(function AirportAutocomplete({
   }, [open, updatePlacement]);
 
   const suggestions = useMemo(() => {
-    if (!open) return [];
+    if (!open || !cachedAirportsModule) return [];
     void catalogVersion;
-    return searchAirports(value, scope, 14);
+    return cachedAirportsModule.searchAirports(value, scope, 14);
   }, [open, value, scope, catalogVersion]);
 
   const airportCount = useMemo(() => {
     void catalogVersion;
-    return getLoadedAirportCount();
+    return cachedAirportsModule ? cachedAirportsModule.getLoadedAirportCount() : 0;
   }, [catalogVersion]);
 
   useEffect(() => {
@@ -377,6 +393,10 @@ export const AirportAutocomplete = React.memo(function AirportAutocomplete({
                       </button>
                     );
                   })}
+                </div>
+              ) : !cachedAirportsModule ? (
+                <div className="px-3 py-5 text-center">
+                  <p className="text-xs text-slate-500">Loading airport directory…</p>
                 </div>
               ) : (
                 <div className="px-3 py-5 text-center space-y-2">

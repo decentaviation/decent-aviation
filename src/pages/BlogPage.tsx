@@ -202,6 +202,20 @@ export function BlogPage() {
             </div>
           </section>
         )}
+
+        <aside
+          aria-label="Editorial and Verification Policy"
+          className="bg-[#FAF9F6] border border-slate-200/90 rounded-2xl p-5 space-y-1.5"
+        >
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-[#8F6D25]">
+            Editorial &amp; Verification Policy
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            All travel guides and immigration briefings are reviewed by Decent Aviation&apos;s Airfare &amp; Visa
+            Research Desk against current airline tariffs, GDS fare rules, and official embassy portals prior to
+            publication or update.
+          </p>
+        </aside>
       </article>
     );
   }
