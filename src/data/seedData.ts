@@ -555,6 +555,429 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
       { label: 'Flight Booking Desk', path: '/flight-booking' },
     ],
   },
+  {
+    slug: 'airline-ticket-refund-rules-pakistan',
+    title: 'Airline Ticket Refund Rules in Pakistan: Cash Refund, Credit & Penalties Explained',
+    seoTitle: 'Airline Ticket Refund Rules Pakistan (2026 Guide) | Decent Aviation',
+    metaDescription: 'Understand airline ticket refund rules in Pakistan, refundable vs non-refundable fares, cancellation penalties, and how to claim your refund fast.',
+    category: 'Flight Booking Tips',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '5 min read',
+    tableOfContents: [
+      'Refundable vs. Non-Refundable Tickets',
+      'How Cancellation Penalties & Tax Refunds Work',
+      'How to Request a Refund Through Decent Aviation',
+    ],
+    sections: [
+      {
+        heading: 'Refundable vs. Non-Refundable Tickets',
+        body: 'Before buying a cheap ticket or sasta ticket, always check the fare family. Promotional Basic or Saver fares are often non-refundable, meaning only unused airport taxes may be returned if you cancel.',
+      },
+      {
+        heading: 'How Cancellation Penalties & Tax Refunds Work',
+        body: 'Full-service carriers like PIA, Emirates, Qatar Airways, and Saudia deduct a fixed cancellation fee per segment on refundable fares. No-show penalties are much higher if you miss your flight without cancelling at least 24 hours prior.',
+      },
+      {
+        heading: 'How to Request a Refund Through Decent Aviation',
+        body: 'Share your PNR and passenger name with our WhatsApp ticketing desk before departure. We calculate the exact airline penalty and process your refund or travel credit transparently.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I get a refund on a non-refundable flight ticket in Pakistan?',
+        answer: 'Base fares on non-refundable tickets are forfeited, but unused government and airport taxes can usually be refunded minus airline processing charges.',
+      },
+      {
+        question: 'How long does an airline ticket refund take in Pakistan?',
+        answer: 'Most airlines process GDS and BSP refunds within 7 to 21 working days depending on the carrier and payment method.',
+      },
+    ],
+    relatedDestinations: ['uae-dubai', 'uk-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'Contact Support', path: '/contact' },
+    ],
+  },
+  {
+    slug: 'ticket-reissue-date-change-guide',
+    title: 'Ticket Reissue & Date Change Guide: Penalties & Fare Difference Explained',
+    seoTitle: 'Flight Ticket Reissue & Date Change Guide | Decent Aviation',
+    metaDescription: 'Learn how flight ticket reissue and date changes work in Pakistan, including airline change fees, fare difference, and no-show rules.',
+    category: 'Flight Booking Tips',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '4 min read',
+    tableOfContents: [
+      'Date Change Fee vs. Fare Difference',
+      'Why You Must Change Before Departure (No-Show Rule)',
+      'Tips to Save on Ticket Reissue Costs',
+    ],
+    sections: [
+      {
+        heading: 'Date Change Fee vs. Fare Difference',
+        body: 'Changing your travel date involves two parts: the fixed airline reissue penalty and any fare difference if your original booking class is sold out on the new date.',
+      },
+      {
+        heading: 'Why You Must Change Before Departure (No-Show Rule)',
+        body: 'If you do not cancel or reissue your ticket before the scheduled flight departure, the airline marks the ticket as a No-Show, which adds a heavy penalty or voids the remaining sectors.',
+      },
+      {
+        heading: 'Tips to Save on Ticket Reissue Costs',
+        body: 'Ask our ticketing specialists to check mid-week dates where the same fare class is available so you only pay the base change fee without a high fare difference.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I change my flight date on WhatsApp with Decent Aviation?',
+        answer: 'Yes. Send your PNR and preferred new dates to our WhatsApp desk and we will quote the exact reissue fee and fare difference before confirming.',
+      },
+    ],
+    relatedDestinations: ['uae-dubai', 'turkey-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'Contact Support', path: '/contact' },
+    ],
+  },
+  {
+    slug: 'cheapest-month-to-fly-from-pakistan',
+    title: 'Cheapest Months to Fly from Pakistan: 2026–2027 Seasonal Airfare Guide',
+    seoTitle: 'Cheapest Months to Fly from Pakistan (2026–2027) | Decent Aviation',
+    metaDescription: 'Discover the cheapest months to book international and domestic flights from Islamabad, Lahore, and Karachi to get the best ticket prices.',
+    category: 'Flight Booking Tips',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '5 min read',
+    tableOfContents: [
+      'Peak vs. Off-Peak Travel Seasons in Pakistan',
+      'Best Months for UAE, Saudi Arabia & UK Flights',
+      'How to Lock in Low Class Fares Early',
+    ],
+    sections: [
+      {
+        heading: 'Peak vs. Off-Peak Travel Seasons in Pakistan',
+        body: 'Airfares from Islamabad, Lahore, and Karachi spike during Eid holidays, summer school vacations (June–August), Ramadan/Umrah peaks, and late December.',
+      },
+      {
+        heading: 'Best Months for UAE, Saudi Arabia & UK Flights',
+        body: 'The best flight rates and sasta tickets are usually found in late January to March, May, and September to mid-November when airline seat demand is lower.',
+      },
+      {
+        heading: 'How to Lock in Low Class Fares Early',
+        body: 'Booking 4 to 8 weeks ahead and flying on Tuesday or Wednesday departures consistently gives you lower class fares than weekend flights.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which month has the cheapest flight tickets from Pakistan?',
+        answer: 'February, May, September, and October typically offer the lowest international airfares from Pakistan outside Eid and Ramadan dates.',
+      },
+    ],
+    relatedDestinations: ['uae-dubai', 'uk-visa', 'turkey-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'Umrah Packages', path: '/umrah-packages' },
+    ],
+  },
+  {
+    slug: 'pakistan-to-uk-flights-pia-british-airways-gulf-carriers',
+    title: 'Pakistan to UK Flights: Direct vs. Gulf Carriers (London, Manchester & Birmingham)',
+    seoTitle: 'Pakistan to UK Flights: Direct vs Gulf Carriers | Decent Aviation',
+    metaDescription: 'Compare Pakistan to UK flights from Islamabad, Lahore, and Karachi to London Heathrow and Manchester across direct and Gulf airlines.',
+    category: 'Travel Guides',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '5 min read',
+    tableOfContents: [
+      'Direct Flights vs. One-Stop Gulf Connections',
+      'Best Airlines for Baggage & Family Travel',
+      'Booking Tips for Cheap UK Tickets',
+    ],
+    sections: [
+      {
+        heading: 'Direct Flights vs. One-Stop Gulf Connections',
+        body: 'Direct flights save transit time, while one-stop Gulf carriers like Emirates, Qatar Airways, Etihad, and Saudia often offer more daily frequencies, modern cabins, and competitive cheap fares.',
+      },
+      {
+        heading: 'Best Airlines for Baggage & Family Travel',
+        body: 'If you are travelling with family or students, compare 30kg–40kg checked baggage allowances rather than just the base ticket price.',
+      },
+      {
+        heading: 'Booking Tips for Cheap UK Tickets',
+        body: 'Flying into London Gatwick or Manchester instead of Heathrow on mid-week dates can significantly lower your total ticket price.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which airlines offer the best fares from Islamabad to London?',
+        answer: 'Gulf carriers such as Qatar Airways, Emirates, Etihad, and Saudia, alongside Turkish Airlines and British Airways, offer competitive options depending on your travel dates.',
+      },
+    ],
+    relatedDestinations: ['uk-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'UK Visa Consultancy', path: '/visa-services' },
+    ],
+  },
+  {
+    slug: 'umrah-flights-jeddah-or-madinah',
+    title: 'Umrah Flights: Should You Land in Jeddah or Madinah? (Zamzam & Baggage Guide)',
+    seoTitle: 'Umrah Flights: Jeddah vs Madinah Airport Guide | Decent Aviation',
+    metaDescription: 'Compare landing in Jeddah vs Madinah for Umrah from Pakistan, including Zamzam water rules, Haramain train access, and baggage allowances.',
+    category: 'Umrah Guides',
+    author: 'Decent Aviation Umrah Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '5 min read',
+    tableOfContents: [
+      'Landing in Jeddah (JED) for Makkah First',
+      'Landing in Madinah (MED) for Peaceful Arrival',
+      'Zamzam Water & Umrah Baggage Rules',
+    ],
+    sections: [
+      {
+        heading: 'Landing in Jeddah (JED) for Makkah First',
+        body: 'King Abdulaziz International Airport (JED) is ideal if you plan to perform Umrah first. You can take the Haramain High-Speed Railway or private transport directly to Makkah.',
+      },
+      {
+        heading: 'Landing in Madinah (MED) for Peaceful Arrival',
+        body: 'Prince Mohammad bin Abdulaziz Airport (MED) is smaller, faster through immigration, and puts you minutes away from Masjid an-Nabawi if you prefer starting in Madinah.',
+      },
+      {
+        heading: 'Zamzam Water & Umrah Baggage Rules',
+        body: 'Most full-service carriers like Saudia and PIA allow one 5-liter Zamzam bottle in addition to your checked baggage, whereas some low-cost airlines charge extra—always verify before booking.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is Zamzam water free on Umrah flights from Pakistan?',
+        answer: 'Full-service airlines like Saudia and PIA typically include 5L Zamzam free for Umrah passengers, while low-cost carriers may apply a separate handling fee.',
+      },
+    ],
+    relatedDestinations: ['uae-dubai'],
+    relatedServices: [
+      { label: 'Umrah Packages', path: '/umrah-packages' },
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+    ],
+  },
+  {
+    slug: 'low-cost-airlines-from-pakistan-compared',
+    title: 'Low-Cost Airlines from Pakistan Compared: Fly Jinnah, Air Arabia, flydubai & flynas',
+    seoTitle: 'Low-Cost Airlines from Pakistan Compared (2026) | Decent Aviation',
+    metaDescription: 'Compare budget airlines flying from Pakistan—Fly Jinnah, Air Arabia, flydubai, and flynas—covering baggage fees, meals, and cheap ticket rules.',
+    category: 'Flight Booking Tips',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '5 min read',
+    tableOfContents: [
+      'What Basic Budget Fares Actually Include',
+      'Comparing Fly Jinnah, Air Arabia, flydubai & flynas',
+      'When a Full-Service Airline Is Actually Cheaper',
+    ],
+    sections: [
+      {
+        heading: 'What Basic Budget Fares Actually Include',
+        body: 'Low-cost carriers offer attractive base fares, but Basic tickets often include only a 7kg–10kg cabin bag. Checked luggage, seat selection, and meals cost extra.',
+      },
+      {
+        heading: 'Comparing Fly Jinnah, Air Arabia, flydubai & flynas',
+        body: 'Fly Jinnah and Air Arabia operate strong Sharjah and domestic/regional networks, flydubai connects Pakistan to Dubai Terminal 2/3, and flynas serves Saudi Arabia.',
+      },
+      {
+        heading: 'When a Full-Service Airline Is Actually Cheaper',
+        body: 'Once you add 20kg–30kg checked baggage and a meal to a budget ticket, a full-service airline promo fare can sometimes cost the same or less.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do low-cost airlines from Pakistan include checked baggage?',
+        answer: 'Not on their lowest Basic fare. You must select a Value/Extra bundle or purchase checked baggage separately.',
+      },
+    ],
+    relatedDestinations: ['uae-dubai'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'Umrah Packages', path: '/umrah-packages' },
+    ],
+  },
+  {
+    slug: 'fare-families-explained-basic-saver-flex',
+    title: 'Airline Fare Families Explained: Basic, Saver, Value & Flex Tickets',
+    seoTitle: 'Airline Fare Families Explained: Basic vs Saver vs Flex | Decent Aviation',
+    metaDescription: 'Learn the difference between Basic, Saver, Value, and Flex airline tickets so you never get surprised by baggage or date-change fees.',
+    category: 'Flight Booking Tips',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '4 min read',
+    tableOfContents: [
+      'Basic / Light Fares',
+      'Saver / Value Fares',
+      'Flex / Plus Fares',
+    ],
+    sections: [
+      {
+        heading: 'Basic / Light Fares',
+        body: 'Designed for hand-carry-only travellers with fixed dates. Usually non-refundable and either non-changeable or subject to high change penalties.',
+      },
+      {
+        heading: 'Saver / Value Fares',
+        body: 'The most popular option for Pakistani travellers—typically includes 20kg–30kg checked baggage and allows date changes for a moderate fee.',
+      },
+      {
+        heading: 'Flex / Plus Fares',
+        body: 'Best for business or uncertain visa timelines, offering free or low-cost date changes, higher baggage allowance, and easier refundability.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which fare family should I book if my visa is still pending?',
+        answer: 'Always choose a Flex or refundable fare—or use a verifiable flight itinerary reservation—until your visa is approved.',
+      },
+    ],
+    relatedDestinations: ['uk-visa', 'schengen-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'Visa Consultancy', path: '/visa-services' },
+    ],
+  },
+  {
+    slug: 'how-to-check-pnr-verify-e-ticket-online-check-in',
+    title: 'How to Check PNR, Verify Your E-Ticket & Complete Online Check-In',
+    seoTitle: 'How to Check PNR & Verify E-Ticket Online | Decent Aviation',
+    metaDescription: 'Step-by-step guide to checking your 6-character PNR, verifying your e-ticket number on the airline website, and completing online check-in.',
+    category: 'Travel Requirements',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '4 min read',
+    tableOfContents: [
+      'PNR vs. 13-Digit E-Ticket Number',
+      'How to Verify Your Ticket on the Airline Website',
+      'Online Check-In Window & Boarding Pass Tips',
+    ],
+    sections: [
+      {
+        heading: 'PNR vs. 13-Digit E-Ticket Number',
+        body: 'Your PNR is a 6-character booking code, while an issued ticket always has a 13-digit e-ticket number. A confirmed ticket must show Status: Confirmed / Ticketed.',
+      },
+      {
+        heading: 'How to Verify Your Ticket on the Airline Website',
+        body: 'Go to the airline’s official Manage Booking page, enter your PNR and Last Name, and confirm your flight times, baggage allowance, and passport details.',
+      },
+      {
+        heading: 'Online Check-In Window & Boarding Pass Tips',
+        body: 'Most international airlines open online check-in 24 to 48 hours before departure, allowing you to pick seats early and save time at the airport counter.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do I know if my flight ticket is genuinely issued?',
+        answer: 'Open the airline’s official Manage Booking page with your PNR and last name and verify that a 13-digit e-ticket number is attached.',
+      },
+    ],
+    relatedDestinations: ['uae-dubai', 'uk-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+      { label: 'Contact Support', path: '/contact' },
+    ],
+  },
+  {
+    slug: 'airline-baggage-allowance-rules-guide',
+    title: 'Airline Baggage Allowance Rules: Checked Bags, Hand Carry & Extra Luggage',
+    seoTitle: 'Airline Baggage Allowance Rules Guide (2026) | Decent Aviation',
+    metaDescription: 'Understand weight vs piece concept baggage rules, hand-carry limits, power bank restrictions, and how to save on extra luggage fees.',
+    category: 'Travel Requirements',
+    author: 'Decent Aviation Airfare Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: false,
+    readTime: '4 min read',
+    tableOfContents: [
+      'Weight Concept vs. Piece Concept (23kg x 2)',
+      'Hand-Carry & Prohibited Items Rules',
+      'Pre-Buying Extra Baggage Online',
+    ],
+    sections: [
+      {
+        heading: 'Weight Concept vs. Piece Concept (23kg x 2)',
+        body: 'Gulf and Asian routes often use the Weight Concept (e.g., 30kg total), while US, Canada, and some UK/European routes use the Piece Concept (e.g., 2 bags of 23kg each).',
+      },
+      {
+        heading: 'Hand-Carry & Prohibited Items Rules',
+        body: 'Keep power banks, lithium batteries, laptops, and medicines in your cabin bag (usually 7kg–10kg), and respect the 100ml liquid rule in hand luggage.',
+      },
+      {
+        heading: 'Pre-Buying Extra Baggage Online',
+        body: 'Purchasing extra kilograms through your travel agent or airline portal before arriving at the airport is up to 50% cheaper than paying excess baggage at check-in.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I put a power bank in my checked luggage?',
+        answer: 'No. Power banks and spare lithium batteries are strictly prohibited in checked baggage and must be carried in your hand luggage.',
+      },
+    ],
+    relatedDestinations: ['uk-visa', 'canada-visa', 'usa-visa'],
+    relatedServices: [
+      { label: 'Flight Booking Desk', path: '/flight-booking' },
+    ],
+  },
+  {
+    slug: 'visit-visa-travel-return-ticket-hotel-booking',
+    title: 'Visit Visa Travel: Confirmed Return Ticket & Hotel Booking Rules Explained',
+    seoTitle: 'Visit Visa Return Ticket & Hotel Booking Rules | Decent Aviation',
+    metaDescription: 'Learn why embassies and airport immigration require a verifiable return ticket and hotel booking for visit visas, and how to avoid costly mistakes.',
+    category: 'Visa Updates',
+    author: 'Decent Aviation Visa Research Desk',
+    publishedAt: '2026-12-31',
+    updatedAt: '2026-12-31',
+    verifiedImmigration: true,
+    readTime: '4 min read',
+    tableOfContents: [
+      'Why Embassies Ask for Flight & Hotel Reservations',
+      'Airport Immigration Checks on Visit Visas',
+      'How Decent Aviation Prepares Verifiable Itineraries',
+    ],
+    sections: [
+      {
+        heading: 'Why Embassies Ask for Flight & Hotel Reservations',
+        body: 'Embassies use your flight itinerary and hotel reservation to verify your intended travel dates, entry/exit ports, and length of stay—without requiring you to buy a non-refundable ticket before visa approval.',
+      },
+      {
+        heading: 'Airport Immigration Checks on Visit Visas',
+        body: 'Once your visa is approved, carry a confirmed return ticket, hotel booking, and sufficient show money/bank cards, as immigration officers at Dubai, UK, Schengen, and Asian airports routinely check them.',
+      },
+      {
+        heading: 'How Decent Aviation Prepares Verifiable Itineraries',
+        body: 'We coordinate verifiable flight reservations and refundable hotel bookings matched to your visa application dates.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Should I buy a non-refundable flight ticket before my visit visa is approved?',
+        answer: 'No. Use a verifiable flight reservation for your visa file and issue the final ticket only after your visa is granted.',
+      },
+    ],
+    relatedDestinations: ['schengen-visa', 'uk-visa', 'uae-dubai'],
+    relatedServices: [
+      { label: 'Visa Consultancy', path: '/visa-services' },
+      { label: 'Hotel Reservations', path: '/hotel-booking' },
+    ],
+  },
 ];
 
 export const INITIAL_TESTIMONIALS: TestimonialItem[] = [];
