@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ArrowRight, CheckCircle2, ClipboardCheck, Clock, Compass, Plane, ShieldAlert } from 'lucide-react';
 import { SeoHead } from '../features/seo/SeoHead.tsx';
@@ -32,6 +33,26 @@ const FLIGHT_FAQS = [
     question: 'Are flight fares fabricated or locked without airline confirmation?',
     answer:
       'Never. Every schedule and fare is verified directly against live carrier inventory before issuing a confirmed PNR and ticket reference.',
+  },
+  {
+    question: 'Which airlines can I book through Decent Aviation from Pakistan?',
+    answer:
+      'We issue confirmed e-tickets on PIA, Airblue, AirSial, Fly Jinnah, Emirates, Qatar Airways, Saudia, Etihad, Turkish Airlines, flydubai, Air Arabia, flynas, British Airways, and global partner carriers.',
+  },
+  {
+    question: 'How do I check my PNR and verify my e-ticket?',
+    answer:
+      'Every issued ticket includes a 6-character PNR and a 13-digit e-ticket number that you can verify directly on the airline’s Manage Booking portal.',
+  },
+  {
+    question: 'Can Decent Aviation help with ticket reissue, date changes, or refunds?',
+    answer:
+      'Yes. Send your PNR and preferred new dates to our WhatsApp desk before departure so we can quote the exact airline reissue penalty and fare difference or process your refund.',
+  },
+  {
+    question: 'Can I get a verifiable flight itinerary for a visit visa application?',
+    answer:
+      'Yes. We prepare verifiable flight reservations matched to your visa dates so you do not have to buy a non-refundable ticket before your visa is approved.',
   },
 ];
 
@@ -431,6 +452,97 @@ export function FlightsPage() {
               <span>Request Live Flight Quote</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
+          </div>
+        </div>
+
+        {/* Logical Topic & Keyword Clusters + Internal Linking */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 pt-4">
+          <div className="p-5 rounded-2xl bg-[#FAF9F6] border border-slate-200/90 space-y-2.5">
+            <h3 className="text-sm font-semibold text-[#162636]">Airlines We Issue</h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              PIA · Airblue · AirSial · Fly Jinnah · Emirates · Qatar Airways · Saudia · Etihad · Turkish Airlines ·
+              flydubai · Air Arabia · flynas · British Airways
+            </p>
+            <Link
+              to="/blog/low-cost-airlines-from-pakistan-compared"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-[#8F6D25] hover:underline"
+            >
+              <span>Compare Low-Cost Airlines</span>
+              <ArrowRight className="w-3 h-3" />
+            </Link>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-[#FAF9F6] border border-slate-200/90 space-y-2.5">
+            <h3 className="text-sm font-semibold text-[#162636]">Cheap Fares &amp; Timing</h3>
+            <ul className="text-xs text-slate-600 space-y-1.5">
+              <li>
+                <Link to="/blog/cheapest-month-to-fly-from-pakistan" className="hover:text-[#8F6D25] underline">
+                  Cheapest Months to Fly from Pakistan
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/how-to-find-cheap-flight-tickets-and-best-fares" className="hover:text-[#8F6D25] underline">
+                  How to Find Sasta &amp; Cheap Tickets
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/fare-families-explained-basic-saver-flex" className="hover:text-[#8F6D25] underline">
+                  Basic, Saver &amp; Flex Fare Families
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-[#FAF9F6] border border-slate-200/90 space-y-2.5">
+            <h3 className="text-sm font-semibold text-[#162636]">Ticketing, PNR &amp; Baggage</h3>
+            <ul className="text-xs text-slate-600 space-y-1.5">
+              <li>
+                <Link to="/blog/how-to-check-pnr-verify-e-ticket-online-check-in" className="hover:text-[#8F6D25] underline">
+                  How to Check PNR &amp; Verify E-Ticket
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/airline-ticket-refund-rules-pakistan" className="hover:text-[#8F6D25] underline">
+                  Airline Ticket Refund Rules Pakistan
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/ticket-reissue-date-change-guide" className="hover:text-[#8F6D25] underline">
+                  Ticket Reissue &amp; Date Change Guide
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/airline-baggage-allowance-rules-guide" className="hover:text-[#8F6D25] underline">
+                  Airline Baggage Allowance Rules
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-[#FAF9F6] border border-slate-200/90 space-y-2.5">
+            <h3 className="text-sm font-semibold text-[#162636]">Umrah, UK &amp; Visa Travel</h3>
+            <ul className="text-xs text-slate-600 space-y-1.5">
+              <li>
+                <Link to="/blog/umrah-flights-jeddah-or-madinah" className="hover:text-[#8F6D25] underline">
+                  Umrah Flights: Jeddah vs. Madinah
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog/pakistan-to-uk-flights-pia-british-airways-gulf-carriers" className="hover:text-[#8F6D25] underline">
+                  Pakistan to UK Flights Guide
+                </Link>
+              </li>
+              <li>
+                <Link to="/visa-services" className="hover:text-[#8F6D25] underline">
+                  Visa Consultancy (45+ Countries)
+                </Link>
+              </li>
+              <li>
+                <Link to="/umrah-packages" className="hover:text-[#8F6D25] underline">
+                  Makkah &amp; Madinah Umrah Packages
+                </Link>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
