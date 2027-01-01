@@ -4,3 +4,15 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/404.html
+  X-Robots-Tag: noindex, nofollow
+
+/blog/post.html
+  X-Robots-Tag: noindex, nofollow
+
+/destinations/detail.html
+  X-Robots-Tag: noindex, nofollow
+
+/flights/route.html
+  X-Robots-Tag: noindex, nofollow

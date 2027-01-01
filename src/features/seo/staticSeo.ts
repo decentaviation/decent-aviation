@@ -39,6 +39,7 @@ export function isPreviewHostname(hostname: string): boolean {
     h.endsWith('.run.app') ||
     h.endsWith('.vercel.app') ||
     h.endsWith('.netlify.app') ||
+    h.endsWith('.workers.dev') ||
     h === 'localhost' ||
     h === '127.0.0.1'
   );
@@ -172,6 +173,17 @@ export const STATIC_PAGE_SEO_BY_TEMPLATE: Record<string, StaticPageSeoInput> = {
           'Yes. Select PKR (default) or another preferred currency in the header or footer switcher to view indicative benchmarks, and receive a finalized written invoice from our Islamabad travel desk on +92 315 5377688.',
       },
     ],
+  },
+  'flights/route.html': {
+    routePath: '/flights/route',
+    canonicalPath: '/flight-booking',
+    title: 'Flight Route Template | Decent Aviation',
+    description: 'Internal route template for Decent Aviation flight guides.',
+    h1: 'Flight Route Template',
+    eyebrow: 'Internal Template',
+    lead: 'Browse live flight routes at /flight-booking.',
+    highlights: [],
+    noindex: true,
   },
   'flights/index.html': {
     routePath: '/flights',
@@ -1134,25 +1146,25 @@ export function injectStaticSeoIntoHtml(
 export function buildSitemapXml(canonicalOrigin: string): string {
   const origin = canonicalOrigin.replace(/\/+$/, '');
   const staticEntries: { path: string; priority: string; lastmod: string; changefreq: string }[] = [
-    { path: '/', priority: '1.0', lastmod: '2026-12-08', changefreq: 'weekly' },
-    { path: '/flight-booking', priority: '0.9', lastmod: '2026-12-08', changefreq: 'weekly' },
-    { path: '/visa-services', priority: '0.9', lastmod: '2026-12-08', changefreq: 'weekly' },
-    { path: '/umrah-packages', priority: '0.9', lastmod: '2026-12-08', changefreq: 'weekly' },
-    { path: '/hotel-booking', priority: '0.8', lastmod: '2026-12-08', changefreq: 'weekly' },
-    { path: '/destinations', priority: '0.9', lastmod: '2026-12-08', changefreq: 'weekly' },
-    { path: '/about', priority: '0.7', lastmod: '2026-12-08', changefreq: 'monthly' },
-    { path: '/contact', priority: '0.8', lastmod: '2026-12-08', changefreq: 'monthly' },
-    { path: '/blog', priority: '0.8', lastmod: '2026-12-08', changefreq: 'weekly' },
-    { path: '/privacy-policy', priority: '0.4', lastmod: '2026-12-08', changefreq: 'yearly' },
-    { path: '/terms-and-conditions', priority: '0.4', lastmod: '2026-12-08', changefreq: 'yearly' },
-    { path: '/refund-policy', priority: '0.4', lastmod: '2026-12-08', changefreq: 'yearly' },
-    { path: '/cookie-policy', priority: '0.4', lastmod: '2026-12-08', changefreq: 'yearly' },
+    { path: '/', priority: '1.0', lastmod: '2027-01-01', changefreq: 'weekly' },
+    { path: '/flight-booking', priority: '0.9', lastmod: '2027-01-01', changefreq: 'weekly' },
+    { path: '/visa-services', priority: '0.9', lastmod: '2027-01-01', changefreq: 'weekly' },
+    { path: '/umrah-packages', priority: '0.9', lastmod: '2027-01-01', changefreq: 'weekly' },
+    { path: '/hotel-booking', priority: '0.8', lastmod: '2027-01-01', changefreq: 'weekly' },
+    { path: '/destinations', priority: '0.9', lastmod: '2027-01-01', changefreq: 'weekly' },
+    { path: '/about', priority: '0.7', lastmod: '2027-01-01', changefreq: 'monthly' },
+    { path: '/contact', priority: '0.8', lastmod: '2027-01-01', changefreq: 'monthly' },
+    { path: '/blog', priority: '0.8', lastmod: '2027-01-01', changefreq: 'weekly' },
+    { path: '/privacy-policy', priority: '0.4', lastmod: '2027-01-01', changefreq: 'yearly' },
+    { path: '/terms-and-conditions', priority: '0.4', lastmod: '2027-01-01', changefreq: 'yearly' },
+    { path: '/refund-policy', priority: '0.4', lastmod: '2027-01-01', changefreq: 'yearly' },
+    { path: '/cookie-policy', priority: '0.4', lastmod: '2027-01-01', changefreq: 'yearly' },
   ];
 
   const flightRouteEntries = FLIGHT_ROUTES.map((r) => ({
     path: `/flights/${r.slug}`,
     priority: '0.85',
-    lastmod: '2026-12-31',
+    lastmod: '2027-01-01',
     changefreq: 'weekly',
   }));
 

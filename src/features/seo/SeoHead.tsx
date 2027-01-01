@@ -154,6 +154,7 @@ export function SeoHead({
       currentHost.endsWith('.run.app') ||
       currentHost.endsWith('.vercel.app') ||
       currentHost.endsWith('.netlify.app') ||
+      currentHost.endsWith('.workers.dev') ||
       currentHost === 'localhost' ||
       currentHost === '127.0.0.1';
 
